@@ -1,0 +1,139 @@
+{
+  "_nota": "Catalogo de 8 racas APROVADO por Leon em 22/12/2026. Gameplay das habilidades raciais e missoes raciais implementado na v0.9.0 (data/racial.json): passiva + ativa em botao proprio + despertar por cadeia de missao racial. Atributos iniciais iguais e toda combinacao raca x classe preservados.",
+  "regras_aprovadas": {
+    "atributos_iniciais_iguais": true,
+    "habilidades_raciais_exclusivas": true,
+    "habilidades_especiais_por_missoes_raciais": true,
+    "progressao_racial_independente_da_classe": true,
+    "progressao_persiste_ao_trocar_de_classe": true,
+    "raca_nao_pode_ser_trocada_livremente": true,
+    "todas_as_racas_desde_a_primeira_versao": true,
+    "aparencia_sem_vantagem_de_atributos": true,
+    "todas_combinacoes_raca_classe_permitidas": true,
+    "sem_ranking_de_poder_entre_racas": true,
+    "linha_de_progressao": [
+      "missoes_de_origem",
+      "desafios_raciais",
+      "habilidades_especiais",
+      "conhecimento_ancestral",
+      "segredos_da_raca",
+      "despertar"
+    ]
+  },
+  "catalogo_status": "aprovado_8_racas",
+  "racas": [
+    {
+      "id": "humano",
+      "nome": "Humano",
+      "status": "aprovado",
+      "origem": "Civilizacoes humanas espalhadas pelos andares da torre",
+      "identidade": "Adaptabilidade, versatilidade e aprendizado",
+      "aparencia": "Aparencia diversificada, sem tracos extremos",
+      "habilidades_raciais": [
+        "Espírito Adaptável",
+        "Determinação Humana",
+        "Potencial Inexplorado"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "elfo",
+      "nome": "Elfo",
+      "status": "aprovado",
+      "origem": "Povos antigos ligados as florestas e a magia natural",
+      "identidade": "Conexao com a natureza, percepcao e energia magica",
+      "aparencia": "Orelhas pontudas, porte elegante",
+      "habilidades_raciais": [
+        "Percepção Élfica",
+        "Sintonia Natural",
+        "Herança Ancestral"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "anao",
+      "nome": "Anão",
+      "status": "aprovado",
+      "origem": "Civilizacoes subterraneas, fortalezas e montanhas antigas",
+      "identidade": "Resistencia, artesanato e dominio dos materiais",
+      "aparencia": "Porte caracteristico, barbas e ornamentos variados",
+      "habilidades_raciais": [
+        "Resistência Ancestral",
+        "Olho do Minerador",
+        "Forja Ancestral"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "draconiano",
+      "nome": "Draconiano",
+      "status": "aprovado",
+      "origem": "Descendentes de antigos seres draconicos",
+      "identidade": "Heranca draconica e afinidade elemental",
+      "aparencia": "Chifres, escamas, olhos especiais e possivel cauda conforme a linhagem",
+      "habilidades_raciais": [
+        "Sangue Dracônico",
+        "Afinidade Elemental",
+        "Despertar Dracônico"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "feral",
+      "nome": "Feral",
+      "status": "aprovado",
+      "origem": "Povos bestiais das florestas e savanas da torre",
+      "identidade": "Instinto, sentidos agucados e vinculo com a natureza selvagem",
+      "aparencia": "Orelhas e cauda animais, tracos felinos/caninos variados por linhagem",
+      "habilidades_raciais": [
+        "Instinto Selvagem",
+        "Faro do Caçador",
+        "Fúria Primal"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "etereo",
+      "nome": "Etéreo",
+      "status": "aprovado",
+      "origem": "Seres espirituais ligados ao fluxo de mana da torre",
+      "identidade": "Espiritualidade, ressonancia magica e equilibrio",
+      "aparencia": "Tons translucidos, marcas luminosas pelo corpo e cabelos etereos",
+      "habilidades_raciais": [
+        "Corpo Etéreo",
+        "Ressonância Espiritual",
+        "Transcendência"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "umbrano",
+      "nome": "Umbrano",
+      "status": "aprovado",
+      "origem": "Povos das sombras ligados ao Pantano das Sombras e ao Dominio Abissal",
+      "identidade": "Furtividade, resiliencia nas trevas e segredos antigos",
+      "aparencia": "Tons escuros de pele/cabelo e olhos luminosos",
+      "habilidades_raciais": [
+        "Véu Sombrio",
+        "Passo nas Trevas",
+        "Coração Abissal"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar"
+    },
+    {
+      "id": "celestial",
+      "nome": "Celestial",
+      "status": "aprovado",
+      "origem": "Linhagem alada ligada ao Arquipelago Celeste e ao Trono Celestial",
+      "identidade": "Luz, liberdade e guardioes do ceu",
+      "aparencia": "Asas, halo de luz e tons claros/dourados",
+      "habilidades_raciais": [
+        "Asas da Aurora",
+        "Bênção Celeste",
+        "Ascensão"
+      ],
+      "implementacao_habilidades": "implementado_v0.9.0_passiva_ativa_despertar",
+      "nota_visual": "Asas visuais + planar na Ascensao (v0.9.0); voo completo pendente"
+    }
+  ]
+}

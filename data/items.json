@@ -1,0 +1,3693 @@
+{
+ "_nota": "Doc 05 + profissoes/fabricacao/pedras + materiais/equipamentos dos Andares 3-10 (torre completa na v0.17.0). Valores PROVISORIOS. 14 espacos = proposta. Aprimoramento protegido, conjuntos 2/4/6, fabricacao sempre produz com 5 qualidades, pedras removiveis sem destruicao.",
+ "conjuntos": {
+  "vale": {
+   "bonus": {
+    "2": {
+     "descricao": "+35 HP e +12 Vigor",
+     "stats": {
+      "hp": 35,
+      "vigor": 12
+     }
+    },
+    "4": {
+     "descricao": "+6 Dano e +9 Defesa",
+     "stats": {
+      "dano": 6,
+      "defesa": 9
+     }
+    },
+    "6": {
+     "descricao": "+5% Crítico, +45 MP e +20 HP",
+     "stats": {
+      "critico": 0.05,
+      "hp": 20,
+      "mp": 45
+     }
+    }
+   },
+   "nome": "Conjunto do Vale"
+  }
+ },
+ "drops": {
+  "besta_abissal": [
+   {
+    "chance": 0.88,
+    "id": "garra_abissal",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "pedra_abissal",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.28
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.24
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "cavaleiro_espectral": [
+   {
+    "chance": 0.88,
+    "id": "essencia_espectral",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "pedra_reino",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.32
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.2
+     ]
+    ]
+   },
+   {
+    "chance": 0.09,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "cogumelo_brilhante": [
+   {
+    "chance": 0.8,
+    "id": "esporo_brilhante",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.4,
+    "id": "erva_curativa",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.18,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.55
+     ],
+     [
+      "raro",
+      0.35
+     ],
+     [
+      "epico",
+      0.1
+     ]
+    ]
+   }
+  ],
+  "crocodilo_sombrio": [
+   {
+    "chance": 0.88,
+    "id": "couro_crocodilo",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "dente_crocodilo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.52
+     ],
+     [
+      "epico",
+      0.36
+     ],
+     [
+      "lendario",
+      0.12
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "cultista_umbral": [
+   {
+    "chance": 0.88,
+    "id": "selo_umbral",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "erva_umbral",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.3
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.22
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "devorador_vazio": [
+   {
+    "chance": 0.88,
+    "id": "nucleo_vazio",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "cristal_violeta",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.3
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.22
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "escorpiao_areia": [
+   {
+    "chance": 0.85,
+    "id": "ferrao_escorpiao",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "carapaca_areia",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.18,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.42
+     ],
+     [
+      "raro",
+      0.42
+     ],
+     [
+      "epico",
+      0.16
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "espectro_pantano": [
+   {
+    "chance": 0.88,
+    "id": "essencia_espectral",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.42,
+    "id": "cogumelo_luminoso",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.36
+     ],
+     [
+      "raro",
+      0.46
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "espirito_lumen": [
+   {
+    "chance": 0.85,
+    "id": "essencia_lumen",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.25,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.5
+     ],
+     [
+      "raro",
+      0.38
+     ],
+     [
+      "epico",
+      0.12
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "espirito_vento": [
+   {
+    "chance": 0.88,
+    "id": "essencia_vento",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "cristal_celeste",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.36
+     ],
+     [
+      "raro",
+      0.46
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "estrela_viva": [
+   {
+    "chance": 0.88,
+    "id": "fragmento_estrela",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "cristal_aurora",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.3
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.22
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "gargula_reino": [
+   {
+    "chance": 0.88,
+    "id": "pedra_gargula",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "pedra_reino",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.28,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.5
+     ],
+     [
+      "epico",
+      0.38
+     ],
+     [
+      "lendario",
+      0.12
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "golem_gelo": [
+   {
+    "chance": 0.85,
+    "id": "cristal_gelo",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "minerio_drakmor",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.18,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.22,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.4
+     ],
+     [
+      "raro",
+      0.42
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_gelo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "golem_nuvem": [
+   {
+    "chance": 0.88,
+    "id": "nuvem_solidificada",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "nucleo_nuvem",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.52
+     ],
+     [
+      "epico",
+      0.36
+     ],
+     [
+      "lendario",
+      0.12
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "golem_obsidiana": [
+   {
+    "chance": 0.88,
+    "id": "obsidiana",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "nucleo_obsidiana",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.52
+     ],
+     [
+      "epico",
+      0.36
+     ],
+     [
+      "lendario",
+      0.12
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardia_pantano": [
+   {
+    "chance": 1.0,
+    "id": "coracao_pantano",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "lotus_negra",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "bolsa_veneno",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.8,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_celeste": [
+   {
+    "chance": 1.0,
+    "id": "coracao_celeste",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_celeste",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "pena_celeste",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.8,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_drakmor": [
+   {
+    "chance": 1.0,
+    "id": "coracao_drakmor",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_drakmor",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "escama_wyvern",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.55
+     ],
+     [
+      "lendario",
+      0.45
+     ]
+    ]
+   },
+   {
+    "chance": 0.8,
+    "id": "pedra_gelo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_floresta": [
+   {
+    "chance": 1.0,
+    "id": "coracao_floresta",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "essencia_lumen",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.45
+     ],
+     [
+      "epico",
+      0.4
+     ],
+     [
+      "lendario",
+      0.15
+     ]
+    ]
+   },
+   {
+    "chance": 0.7,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_ignis": [
+   {
+    "chance": 1.0,
+    "id": "coracao_ignis",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_brasa",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "escama_salamandra",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.8,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_sahr": [
+   {
+    "chance": 1.0,
+    "id": "coracao_sahr",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_sahr",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "bandagem_antiga",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.8,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "guardiao_vale": [
+   {
+    "chance": 1.0,
+    "id": "fragmento_guardiao",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "fragmento_pedra",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "garantir_reliquia": 0.35,
+    "raridades": [
+     [
+      "raro",
+      0.55
+     ],
+     [
+      "epico",
+      0.35
+     ],
+     [
+      "lendario",
+      0.1
+     ]
+    ]
+   },
+   {
+    "chance": 0.6,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "harpia_celeste": [
+   {
+    "chance": 0.88,
+    "id": "pena_celeste",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "erva_celeste",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.36
+     ],
+     [
+      "raro",
+      0.46
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "harpia_cinzas": [
+   {
+    "chance": 0.88,
+    "id": "pena_cinza",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "erva_cinza",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.36
+     ],
+     [
+      "raro",
+      0.46
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "lobo": [
+   {
+    "chance": 0.75,
+    "id": "presa_lobo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.65,
+    "id": "pele_lobo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.35,
+    "id": "fragmento_pedra",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.16,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "equipamento": true,
+    "raridades": [
+     [
+      "comum",
+      0.45
+     ],
+     [
+      "incomum",
+      0.38
+     ],
+     [
+      "raro",
+      0.14
+     ],
+     [
+      "epico",
+      0.03
+     ]
+    ]
+   },
+   {
+    "chance": 0.06,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "lobo_neve": [
+   {
+    "chance": 0.8,
+    "id": "pele_neve",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "presa_gelo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.18,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.22,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.45
+     ],
+     [
+      "raro",
+      0.4
+     ],
+     [
+      "epico",
+      0.15
+     ]
+    ]
+   },
+   {
+    "chance": 0.07,
+    "id": "pedra_gelo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "mago_caido": [
+   {
+    "chance": 0.88,
+    "id": "pagina_perdida",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "cristal_espectral",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.22,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.32
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.2
+     ]
+    ]
+   },
+   {
+    "chance": 0.09,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "mumia_guardia": [
+   {
+    "chance": 0.88,
+    "id": "bandagem_antiga",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.42,
+    "id": "amuleto_mumia",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_mp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.38
+     ],
+     [
+      "raro",
+      0.44
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.09,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "querubim_guardiao": [
+   {
+    "chance": 0.88,
+    "id": "pena_querubim",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "erva_amanhecer",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.3
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.22
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "raposa_musgo": [
+   {
+    "chance": 0.75,
+    "id": "pelo_musgo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.4,
+    "id": "presa_lobo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.45
+     ],
+     [
+      "raro",
+      0.4
+     ],
+     [
+      "epico",
+      0.15
+     ]
+    ]
+   },
+   {
+    "chance": 0.06,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "rei_esquecido": [
+   {
+    "chance": 1.0,
+    "id": "fragmento_coroa",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_espectral",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "essencia_espectral",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.85,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "salamandra_lava": [
+   {
+    "chance": 0.88,
+    "id": "escama_salamandra",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "cristal_brasa",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.18,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.36
+     ],
+     [
+      "raro",
+      0.46
+     ],
+     [
+      "epico",
+      0.18
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_fogo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "sapo_venenoso": [
+   {
+    "chance": 0.88,
+    "id": "bolsa_veneno",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "erva_pantano",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.16,
+    "id": "antidoto_pantano",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.24,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.4
+     ],
+     [
+      "raro",
+      0.44
+     ],
+     [
+      "epico",
+      0.16
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "senhor_abissal": [
+   {
+    "chance": 1.0,
+    "id": "coracao_abismo",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_violeta",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "nucleo_vazio",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.85,
+    "id": "pedra_sombra",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "sentinela_celestial": [
+   {
+    "chance": 0.88,
+    "id": "nucleo_aurora",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.45,
+    "id": "pedra_dourada",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "incomum",
+      0.28
+     ],
+     [
+      "raro",
+      0.48
+     ],
+     [
+      "epico",
+      0.24
+     ]
+    ]
+   },
+   {
+    "chance": 0.1,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "slime": [
+   {
+    "chance": 0.9,
+    "id": "gelatina_slime",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.3,
+    "id": "erva_curativa",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.22,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.14,
+    "equipamento": true,
+    "raridades": [
+     [
+      "comum",
+      0.62
+     ],
+     [
+      "incomum",
+      0.3
+     ],
+     [
+      "raro",
+      0.08
+     ]
+    ]
+   },
+   {
+    "chance": 0.05,
+    "id": "pedra_gelo",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "supremo_guardiao_trono": [
+   {
+    "chance": 1.0,
+    "id": "coracao_trono",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "cristal_aurora",
+    "qtd": [
+     2,
+     4
+    ]
+   },
+   {
+    "chance": 1.0,
+    "id": "nucleo_aurora",
+    "qtd": [
+     2,
+     3
+    ]
+   },
+   {
+    "chance": 1.0,
+    "equipamento": true,
+    "raridades": [
+     [
+      "epico",
+      0.5
+     ],
+     [
+      "lendario",
+      0.5
+     ]
+    ]
+   },
+   {
+    "chance": 0.85,
+    "id": "pedra_luz",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "verme_dunas": [
+   {
+    "chance": 0.85,
+    "id": "dente_verme",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.5,
+    "id": "couro_verme",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.26,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.55
+     ],
+     [
+      "epico",
+      0.35
+     ],
+     [
+      "lendario",
+      0.1
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ],
+  "wyvern_jovem": [
+   {
+    "chance": 0.85,
+    "id": "escama_wyvern",
+    "qtd": [
+     1,
+     2
+    ]
+   },
+   {
+    "chance": 0.4,
+    "id": "cristal_drakmor",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.2,
+    "id": "pocao_hp",
+    "qtd": [
+     1,
+     1
+    ]
+   },
+   {
+    "chance": 0.25,
+    "equipamento": true,
+    "raridades": [
+     [
+      "raro",
+      0.55
+     ],
+     [
+      "epico",
+      0.35
+     ],
+     [
+      "lendario",
+      0.1
+     ]
+    ]
+   },
+   {
+    "chance": 0.08,
+    "id": "pedra_raio",
+    "qtd": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "espacos": [
+  {
+   "icone": "⚔",
+   "id": "arma",
+   "nome": "Arma"
+  },
+  {
+   "icone": "🛡",
+   "id": "secundaria",
+   "nome": "Mão secundária"
+  },
+  {
+   "icone": "🎩",
+   "id": "cabeca",
+   "nome": "Cabeça"
+  },
+  {
+   "icone": "👕",
+   "id": "peito",
+   "nome": "Peito"
+  },
+  {
+   "icone": "✦",
+   "id": "ombros",
+   "nome": "Ombros"
+  },
+  {
+   "icone": "🧤",
+   "id": "maos",
+   "nome": "Mãos"
+  },
+  {
+   "icone": "👖",
+   "id": "pernas",
+   "nome": "Pernas"
+  },
+  {
+   "icone": "🥾",
+   "id": "pes",
+   "nome": "Pés"
+  },
+  {
+   "icone": "🧣",
+   "id": "costas",
+   "nome": "Costas"
+  },
+  {
+   "icone": "◆",
+   "id": "cintura",
+   "nome": "Cintura"
+  },
+  {
+   "icone": "📿",
+   "id": "colar",
+   "nome": "Colar"
+  },
+  {
+   "icone": "○",
+   "id": "anel_esq",
+   "nome": "Anel esquerdo"
+  },
+  {
+   "icone": "◎",
+   "id": "anel_dir",
+   "nome": "Anel direito"
+  },
+  {
+   "icone": "🔮",
+   "id": "reliquia",
+   "nome": "Relíquia"
+  }
+ ],
+ "itens": [
+  {
+   "classes": [
+    "espadachim"
+   ],
+   "espaco": "arma",
+   "icone": "🗡",
+   "id": "espada_iniciante",
+   "nome": "Espada do Despertar",
+   "stats": {
+    "dano": 7
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "cavaleiro"
+   ],
+   "espaco": "arma",
+   "icone": "⚔",
+   "id": "espada_cavaleiro",
+   "nome": "Lâmina do Guardião",
+   "stats": {
+    "dano": 6,
+    "defesa": 2
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "assassino"
+   ],
+   "espaco": "arma",
+   "icone": "🗡",
+   "id": "adagas_iniciante",
+   "nome": "Adagas da Sombra",
+   "stats": {
+    "critico": 0.02,
+    "dano": 6
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "arqueiro"
+   ],
+   "espaco": "arma",
+   "icone": "🏹",
+   "id": "arco_iniciante",
+   "nome": "Arco de Carvalho",
+   "stats": {
+    "critico": 0.01,
+    "dano": 7
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "mago_elemental"
+   ],
+   "espaco": "arma",
+   "icone": "🔥",
+   "id": "cajado_elemental",
+   "nome": "Cajado Elemental",
+   "stats": {
+    "dano": 8,
+    "mp": 15
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "mago_arcano"
+   ],
+   "espaco": "arma",
+   "icone": "✦",
+   "id": "cajado_arcano",
+   "nome": "Cajado Arcano",
+   "stats": {
+    "dano": 8,
+    "mp": 18
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "clerigo"
+   ],
+   "espaco": "arma",
+   "icone": "✚",
+   "id": "maca_sagrada",
+   "nome": "Maça Sagrada",
+   "stats": {
+    "dano": 6,
+    "hp": 15
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "invocador"
+   ],
+   "espaco": "arma",
+   "icone": "🔮",
+   "id": "orbe_espiritual",
+   "nome": "Orbe Espiritual",
+   "stats": {
+    "dano": 7,
+    "mp": 15
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "secundaria",
+   "icone": "🛡",
+   "id": "escudo_vale",
+   "nome": "Escudo do Vale",
+   "stats": {
+    "defesa": 6,
+    "hp": 10
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "secundaria",
+   "icone": "📖",
+   "id": "grimorio_aprendiz",
+   "nome": "Grimório do Aprendiz",
+   "stats": {
+    "dano": 3,
+    "mp": 12
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "cabeca",
+   "icone": "🎩",
+   "id": "chapeu_vale",
+   "nome": "Chapéu do Vale",
+   "stats": {
+    "defesa": 3,
+    "hp": 8
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "peito",
+   "icone": "👕",
+   "id": "tunica_vale",
+   "nome": "Túnica do Vale",
+   "stats": {
+    "defesa": 6,
+    "hp": 18
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "ombros",
+   "icone": "✦",
+   "id": "ombreiras_vale",
+   "nome": "Ombreiras do Vale",
+   "stats": {
+    "defesa": 4
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "maos",
+   "icone": "🧤",
+   "id": "luvas_vale",
+   "nome": "Luvas do Vale",
+   "stats": {
+    "critico": 0.01,
+    "defesa": 3
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "pernas",
+   "icone": "👖",
+   "id": "calca_vale",
+   "nome": "Calça do Vale",
+   "stats": {
+    "defesa": 5,
+    "vigor": 8
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "conjunto": "vale",
+   "espaco": "pes",
+   "icone": "🥾",
+   "id": "botas_vale",
+   "nome": "Botas do Vale",
+   "stats": {
+    "defesa": 3,
+    "vigor": 10
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "costas",
+   "icone": "🌸",
+   "id": "capa_cerejeira",
+   "nome": "Capa das Cerejeiras",
+   "stats": {
+    "defesa": 3,
+    "vigor": 8
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "cintura",
+   "icone": "◆",
+   "id": "cinto_aventureiro",
+   "nome": "Cinto do Aventureiro",
+   "stats": {
+    "defesa": 2,
+    "hp": 12
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "colar",
+   "icone": "📿",
+   "id": "colar_lumen",
+   "nome": "Colar de Lúmen",
+   "stats": {
+    "dano": 2,
+    "mp": 18
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "anel_esq",
+   "icone": "○",
+   "id": "anel_vigor",
+   "nome": "Anel do Vigor",
+   "stats": {
+    "hp": 8,
+    "vigor": 14
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "anel_dir",
+   "icone": "◎",
+   "id": "anel_precisao",
+   "nome": "Anel da Precisão",
+   "stats": {
+    "critico": 0.025,
+    "dano": 2
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "espaco": "reliquia",
+   "icone": "🔮",
+   "id": "reliquia_guardiao",
+   "nome": "Relíquia do Guardião",
+   "stats": {
+    "dano": 4,
+    "defesa": 7,
+    "hp": 30
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Material macio usado no aprimoramento.",
+   "icone": "🟢",
+   "id": "gelatina_slime",
+   "nome": "Gelatina de Slime",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Presa afiada usada no aprimoramento.",
+   "icone": "🦷",
+   "id": "presa_lobo",
+   "nome": "Presa de Lobo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pele resistente para equipamentos.",
+   "icone": "🐺",
+   "id": "pele_lobo",
+   "nome": "Pele de Lobo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fragmento mineral de aprimoramento.",
+   "icone": "🪨",
+   "id": "fragmento_pedra",
+   "nome": "Fragmento de Pedra",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fragmento raro do Guardião do Vale.",
+   "icone": "💎",
+   "id": "fragmento_guardiao",
+   "nome": "Fragmento do Guardião",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva fresca do Vale do Despertar.",
+   "icone": "🌿",
+   "id": "erva_curativa",
+   "nome": "Erva Curativa",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Restaura 40% do HP máximo.",
+   "icone": "♥",
+   "id": "pocao_hp",
+   "nome": "Poção de HP",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Restaura 40% do MP máximo.",
+   "icone": "◆",
+   "id": "pocao_mp",
+   "nome": "Poção de MP",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Luz viva condensada da Floresta de Lúmen.",
+   "icone": "✨",
+   "id": "essencia_lumen",
+   "nome": "Essência de Lúmen",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Esporo que brilha no escuro.",
+   "icone": "🍄",
+   "id": "esporo_brilhante",
+   "nome": "Esporo Brilhante",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pelagem macia coberta de musgo luminoso.",
+   "icone": "🦊",
+   "id": "pelo_musgo",
+   "nome": "Pelo de Musgo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo pulsante do Guardião da Floresta.",
+   "icone": "💚",
+   "id": "coracao_floresta",
+   "nome": "Coração da Floresta",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Manto tecido com fibras luminosas da floresta.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_lumen",
+   "nome": "Manto de Lúmen",
+   "stats": {
+    "critico": 0.015,
+    "defesa": 5,
+    "mp": 20
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Amuleto que guarda a luz dos vaga-lumes.",
+   "espaco": "colar",
+   "icone": "🔆",
+   "id": "amuleto_lumen",
+   "nome": "Amuleto de Lúmen",
+   "stats": {
+    "dano": 4,
+    "mp": 25
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Minério bruto das rochas do Vale e de Lúmen. Base da forja.",
+   "icone": "⛏",
+   "id": "minerio_ferro",
+   "nome": "Minério de Ferro",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Minério raro e brilhante, achado por mineradores experientes.",
+   "icone": "✧",
+   "id": "minerio_prata",
+   "nome": "Minério de Prata",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Combustível da forja e da cozinha.",
+   "icone": "⬛",
+   "id": "carvao",
+   "nome": "Carvão",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Tronco firme cortado das árvores do Vale.",
+   "icone": "🪵",
+   "id": "madeira_carvalho",
+   "nome": "Madeira de Carvalho",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira luminosa da Floresta de Lúmen, leve e resistente.",
+   "icone": "🌲",
+   "id": "madeira_lumen",
+   "nome": "Madeira de Lúmen",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fibras para tecidos, cordas e artesanato.",
+   "icone": "🧵",
+   "id": "fibra_vegetal",
+   "nome": "Fibra Vegetal",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fruta doce colhida nos arbustos e árvores frutíferas.",
+   "icone": "🍎",
+   "id": "fruta_do_vale",
+   "nome": "Fruta do Vale",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cogumelo comestível, ótimo em ensopados.",
+   "icone": "🍄",
+   "id": "cogumelo_saboroso",
+   "nome": "Cogumelo Saboroso",
+   "tipo": "material"
+  },
+  {
+   "cor": "#FF7A33",
+   "descricao": "Encanta com fogo: +3 Dano e dano elemental de fogo.",
+   "elemento": "fogo",
+   "icone": "🔥",
+   "id": "pedra_fogo",
+   "nome": "Pedra de Fogo",
+   "stats": {
+    "dano": 3
+   },
+   "tipo": "pedra"
+  },
+  {
+   "cor": "#6ED3FF",
+   "descricao": "Encanta com gelo: +2 Dano, +10 MP e dano elemental de gelo.",
+   "elemento": "gelo",
+   "icone": "❄",
+   "id": "pedra_gelo",
+   "nome": "Pedra de Gelo",
+   "stats": {
+    "dano": 2,
+    "mp": 10
+   },
+   "tipo": "pedra"
+  },
+  {
+   "cor": "#FFE14D",
+   "descricao": "Encanta com raio: +2 Dano, +1,5% Crítico e dano elemental de raio.",
+   "elemento": "raio",
+   "icone": "⚡",
+   "id": "pedra_raio",
+   "nome": "Pedra de Raio",
+   "stats": {
+    "critico": 0.015,
+    "dano": 2
+   },
+   "tipo": "pedra"
+  },
+  {
+   "cor": "#FFF3B0",
+   "descricao": "Encanta com luz: +2 Dano, +15 HP e dano elemental de luz.",
+   "elemento": "luz",
+   "icone": "☀",
+   "id": "pedra_luz",
+   "nome": "Pedra de Luz",
+   "stats": {
+    "dano": 2,
+    "hp": 15
+   },
+   "tipo": "pedra"
+  },
+  {
+   "cor": "#B388FF",
+   "descricao": "Encanta com sombra: +3 Dano, +1% Crítico e dano elemental de sombra.",
+   "elemento": "sombra",
+   "icone": "☾",
+   "id": "pedra_sombra",
+   "nome": "Pedra de Sombra",
+   "stats": {
+    "critico": 0.01,
+    "dano": 3
+   },
+   "tipo": "pedra"
+  },
+  {
+   "classes": [
+    "espadachim",
+    "cavaleiro"
+   ],
+   "descricao": "Lâmina forjada por você na bigorna.",
+   "espaco": "arma",
+   "icone": "🗡",
+   "id": "espada_forjada",
+   "nome": "Espada Forjada",
+   "stats": {
+    "dano": 11
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "assassino"
+   ],
+   "descricao": "Par de adagas equilibradas, feitas à mão.",
+   "espaco": "arma",
+   "icone": "🗡",
+   "id": "adagas_forjadas",
+   "nome": "Adagas Forjadas",
+   "stats": {
+    "critico": 0.02,
+    "dano": 10
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "arqueiro"
+   ],
+   "descricao": "Arco de madeira reforçada com ferro.",
+   "espaco": "arma",
+   "icone": "🏹",
+   "id": "arco_forjado",
+   "nome": "Arco Reforçado",
+   "stats": {
+    "critico": 0.015,
+    "dano": 11
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "classes": [
+    "mago_elemental",
+    "mago_arcano",
+    "clerigo",
+    "invocador"
+   ],
+   "descricao": "Cajado com runas gravadas pelo ferreiro.",
+   "espaco": "arma",
+   "icone": "✦",
+   "id": "cajado_forjado",
+   "nome": "Cajado Rúnico",
+   "stats": {
+    "dano": 11,
+    "mp": 20
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Peitoral de ferro batido, serve para qualquer classe.",
+   "espaco": "peito",
+   "icone": "🛡",
+   "id": "armadura_forjada",
+   "nome": "Armadura Forjada",
+   "stats": {
+    "defesa": 10,
+    "hp": 24
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo firme com acabamento dourado.",
+   "espaco": "cabeca",
+   "icone": "⛑",
+   "id": "elmo_forjado",
+   "nome": "Elmo Forjado",
+   "stats": {
+    "defesa": 6,
+    "hp": 14
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Botas de couro e ferro para longas jornadas.",
+   "espaco": "pes",
+   "icone": "🥾",
+   "id": "botas_reforcadas",
+   "nome": "Botas Reforçadas",
+   "stats": {
+    "defesa": 5,
+    "vigor": 16
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Anel lapidado à mão com prata do Vale.",
+   "espaco": "anel_esq",
+   "icone": "○",
+   "id": "anel_artesao",
+   "nome": "Anel do Artesão",
+   "stats": {
+    "dano": 3,
+    "sorte": 2
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Colar de contas luminosas feito à mão.",
+   "espaco": "colar",
+   "icone": "📿",
+   "id": "colar_artesao",
+   "nome": "Colar do Artesão",
+   "stats": {
+    "dano": 3,
+    "mp": 22
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Capa tecida com fibras e pele macia.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "capa_artesao",
+   "nome": "Capa do Artesão",
+   "stats": {
+    "agilidade": 1,
+    "defesa": 5,
+    "vigor": 14
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "buff": {
+    "duracao": 120,
+    "stat": "dano",
+    "valor": 0.18
+   },
+   "descricao": "Alquimia: +18% de dano por 2 min.",
+   "icone": "🧪",
+   "id": "elixir_forca",
+   "nome": "Elixir da Força",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 120,
+    "stat": "defesa",
+    "valor": 0.25
+   },
+   "descricao": "Alquimia: +25% de defesa por 2 min.",
+   "icone": "🧪",
+   "id": "tonico_defesa",
+   "nome": "Tônico da Muralha",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "dano",
+    "valor": 0.12
+   },
+   "descricao": "Comida quente: +12% de dano por 4 min.",
+   "icone": "🍲",
+   "id": "ensopado_vale",
+   "nome": "Ensopado do Vale",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "velocidade",
+    "valor": 0.12
+   },
+   "descricao": "Comida leve: +12% de velocidade por 4 min.",
+   "icone": "🥗",
+   "id": "salada_lumen",
+   "nome": "Salada de Lúmen",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 180,
+    "stat": "regen",
+    "valor": 0.006
+   },
+   "descricao": "Chá calmante: regenera HP por 3 min.",
+   "icone": "🍵",
+   "id": "cha_ervas",
+   "nome": "Chá de Ervas",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "defesa",
+    "valor": 0.15
+   },
+   "descricao": "Doce reforçado: +15% de defesa por 4 min.",
+   "icone": "🍰",
+   "id": "bolo_frutas",
+   "nome": "Bolo de Frutas",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Pelagem espessa e macia do Lobo das Neves.",
+   "icone": "🐺",
+   "id": "pele_neve",
+   "nome": "Pele das Neves",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Presa translúcida, sempre fria ao toque.",
+   "icone": "🦷",
+   "id": "presa_gelo",
+   "nome": "Presa de Gelo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fragmento vivo do Golem de Gelo; nunca derrete.",
+   "icone": "❄",
+   "id": "cristal_gelo",
+   "nome": "Cristal de Gelo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Escama leve e resistente das Montanhas de Drakmor.",
+   "icone": "🐉",
+   "id": "escama_wyvern",
+   "nome": "Escama de Wyvern",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo gelado e pulsante do Guardião de Drakmor.",
+   "icone": "💙",
+   "id": "coracao_drakmor",
+   "nome": "Coração de Drakmor",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Minério azulado das minas de Drakmor, cobiçado por ferreiros.",
+   "icone": "⛏",
+   "id": "minerio_drakmor",
+   "nome": "Minério de Drakmor",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal da caverna sob as montanhas; guarda luz do inverno.",
+   "icone": "💎",
+   "id": "cristal_drakmor",
+   "nome": "Cristal de Drakmor",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira resinosa dos pinheiros nevados de Drakmor.",
+   "icone": "🌲",
+   "id": "madeira_pinheiro",
+   "nome": "Madeira de Pinheiro",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Flor rara que desabrocha na neve das encostas.",
+   "icone": "🌸",
+   "id": "flor_alpina",
+   "nome": "Flor Alpina",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Manto forrado com pele das neves; o vento frio passa longe.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_drakmor",
+   "nome": "Manto de Drakmor",
+   "stats": {
+    "critico": 0.02,
+    "defesa": 8,
+    "hp": 35
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal de Drakmor lapidado pelos mineiros do acampamento.",
+   "espaco": "colar",
+   "icone": "💎",
+   "id": "amuleto_drakmor",
+   "nome": "Amuleto de Drakmor",
+   "stats": {
+    "dano": 7,
+    "mp": 35
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de minério de Drakmor com chifres de wyvern.",
+   "espaco": "cabeca",
+   "icone": "⛑",
+   "id": "elmo_drakmor",
+   "nome": "Elmo de Drakmor",
+   "stats": {
+    "defesa": 7,
+    "hp": 30
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Ferrão âmbar do Escorpião de Areia; ainda pinga veneno dourado.",
+   "icone": "🦂",
+   "id": "ferrao_escorpiao",
+   "nome": "Ferrão de Escorpião",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Placa leve e resistente, polida pelas dunas de Sahr.",
+   "icone": "🛡",
+   "id": "carapaca_areia",
+   "nome": "Carapaça de Areia",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Linho milenar das Múmias Guardiãs, bordado com fios de ouro.",
+   "icone": "🧻",
+   "id": "bandagem_antiga",
+   "nome": "Bandagem Antiga",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Amuleto de vidro azul que as múmias guardavam no peito.",
+   "icone": "🧿",
+   "id": "amuleto_mumia",
+   "nome": "Olho de Sahr",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Dente curvo do Verme das Dunas, duro como marfim.",
+   "icone": "🦷",
+   "id": "dente_verme",
+   "nome": "Dente do Verme",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Couro espesso que desliza na areia sem rasgar.",
+   "icone": "🟤",
+   "id": "couro_verme",
+   "nome": "Couro do Verme",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo solar e pulsante do Guardião de Sahr.",
+   "icone": "🌞",
+   "id": "coracao_sahr",
+   "nome": "Coração de Sahr",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal do deserto que guarda a luz do meio-dia.",
+   "icone": "🔶",
+   "id": "cristal_sahr",
+   "nome": "Cristal de Sahr",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fruta doce e suculenta dos cactos do oásis.",
+   "icone": "🌵",
+   "id": "fruta_cacto",
+   "nome": "Fruta de Cacto",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Água fresca guardada no coração do cacto.",
+   "icone": "💧",
+   "id": "agua_cacto",
+   "nome": "Água de Cacto",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva rara que floresce depois da tempestade de areia.",
+   "icone": "🌿",
+   "id": "erva_deserto",
+   "nome": "Erva do Deserto",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Tâmara doce das palmeiras do oásis de Sahr.",
+   "icone": "🫒",
+   "id": "tamara_dourada",
+   "nome": "Tâmara Dourada",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira fibrosa e leve das palmeiras do deserto.",
+   "icone": "🪵",
+   "id": "madeira_tamareira",
+   "nome": "Madeira de Tamareira",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Manto leve de linho antigo que dança com o vento do deserto.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_sahr",
+   "nome": "Manto de Sahr",
+   "stats": {
+    "critico": 0.025,
+    "defesa": 10,
+    "hp": 45
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal de Sahr lapidado pelos artesãos do oásis.",
+   "espaco": "colar",
+   "icone": "🔶",
+   "id": "amuleto_sahr",
+   "nome": "Amuleto de Sahr",
+   "stats": {
+    "dano": 9,
+    "mp": 42
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo dourado com listras azuis, no estilo dos guardiões da pirâmide.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_sahr",
+   "nome": "Elmo de Sahr",
+   "stats": {
+    "defesa": 9,
+    "hp": 38
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.008
+   },
+   "descricao": "Fruta de cacto e tâmara: regenera HP por 4 min.",
+   "icone": "🧃",
+   "id": "suco_oasis",
+   "nome": "Suco do Oásis",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Glândula venenosa do sapo do brejo. A Vó Ciça paga bem.",
+   "icone": "🧪",
+   "id": "bolsa_veneno",
+   "nome": "Bolsa de Veneno",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Névoa fria que sobra de um espectro do pântano.",
+   "icone": "👻",
+   "id": "essencia_espectral",
+   "nome": "Essência Espectral",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Couro escuro e resistente do crocodilo sombrio.",
+   "icone": "🐊",
+   "id": "couro_crocodilo",
+   "nome": "Couro de Crocodilo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Dente afiado, ótimo para lâminas e elmos.",
+   "icone": "🦷",
+   "id": "dente_crocodilo",
+   "nome": "Dente de Crocodilo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo verde e pulsante da Guardiã do Pântano.",
+   "icone": "💚",
+   "id": "coracao_pantano",
+   "nome": "Coração do Pântano",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cogumelo do bosque que brilha no escuro.",
+   "icone": "🍄",
+   "id": "cogumelo_luminoso",
+   "nome": "Cogumelo Luminoso",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva medicinal das margens da água negra.",
+   "icone": "🌿",
+   "id": "erva_pantano",
+   "nome": "Erva do Pântano",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Flor rara e escura do Lago Negro. Base do antídoto.",
+   "icone": "🪷",
+   "id": "lotus_negra",
+   "nome": "Lótus Negra",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira encharcada e resistente das palafitas.",
+   "icone": "🪵",
+   "id": "madeira_brejo",
+   "nome": "Madeira do Brejo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Receita da Vó Ciça: cura o veneno na hora e restaura um pouco de HP.",
+   "icone": "🧴",
+   "id": "antidoto_pantano",
+   "nome": "Antídoto do Pântano",
+   "tipo": "consumivel"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.01
+   },
+   "descricao": "Chá de ervas do pântano: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_pantano",
+   "nome": "Chá do Brejo",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto de couro de crocodilo com forro de musgo luminoso.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_pantano",
+   "nome": "Manto do Pântano",
+   "stats": {
+    "critico": 0.03,
+    "defesa": 13,
+    "hp": 58
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Lótus negra lapidada que guarda a luz dos vaga-lumes.",
+   "espaco": "colar",
+   "icone": "🪷",
+   "id": "amuleto_pantano",
+   "nome": "Amuleto do Pântano",
+   "stats": {
+    "dano": 11,
+    "mp": 52
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de couro de crocodilo com dentes e olhos de sapo.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_pantano",
+   "nome": "Elmo do Pântano",
+   "stats": {
+    "defesa": 11,
+    "hp": 48
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Escama quente que nunca esfria de vez.",
+   "icone": "🦎",
+   "id": "escama_salamandra",
+   "nome": "Escama de Salamandra",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Coração de vidro vulcânico do golem.",
+   "icone": "🖤",
+   "id": "nucleo_obsidiana",
+   "nome": "Núcleo de Obsidiana",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pena cinzenta com a ponta ainda morna.",
+   "icone": "🪶",
+   "id": "pena_cinza",
+   "nome": "Pena de Cinzas",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo incandescente do Guardião de Ignis.",
+   "icone": "❤️‍🔥",
+   "id": "coracao_ignis",
+   "nome": "Coração de Ignis",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Vidro vulcânico negro, afiado e resistente.",
+   "icone": "🖤",
+   "id": "obsidiana",
+   "nome": "Obsidiana",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal que guarda uma brasa viva por dentro.",
+   "icone": "🔶",
+   "id": "cristal_brasa",
+   "nome": "Cristal de Brasa",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva que nasce na cinza e cheira a chuva quente.",
+   "icone": "🌿",
+   "id": "erva_cinza",
+   "nome": "Erva de Cinza",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira negra de árvores que o fogo poupou.",
+   "icone": "🪵",
+   "id": "madeira_carbonizada",
+   "nome": "Madeira Carbonizada",
+   "tipo": "material"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.01
+   },
+   "descricao": "Chá de ervas de cinza: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_cinzas",
+   "nome": "Chá das Cinzas",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto de escamas de salamandra com forro de cinza fina.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_ignis",
+   "nome": "Manto de Ignis",
+   "stats": {
+    "critico": 0.03,
+    "defesa": 16,
+    "hp": 72
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal de brasa lapidado que pulsa como um coração.",
+   "espaco": "colar",
+   "icone": "🔶",
+   "id": "amuleto_ignis",
+   "nome": "Amuleto de Ignis",
+   "stats": {
+    "dano": 14,
+    "mp": 64
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de obsidiana com chifres de vidro vulcânico.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_ignis",
+   "nome": "Elmo de Ignis",
+   "stats": {
+    "defesa": 14,
+    "hp": 60
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Pena azul-celeste que nunca cai: flutua devagar.",
+   "icone": "🪶",
+   "id": "pena_celeste",
+   "nome": "Pena Celeste",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Coração macio e pesado do golem de nuvem.",
+   "icone": "☁",
+   "id": "nucleo_nuvem",
+   "nome": "Núcleo de Nuvem",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Vento engarrafado em espiral luminosa.",
+   "icone": "💨",
+   "id": "essencia_vento",
+   "nome": "Essência do Vento",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Núcleo dourado do Guardião Celeste, quente como o sol.",
+   "icone": "🌟",
+   "id": "coracao_celeste",
+   "nome": "Coração Celeste",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal que guarda a luz do céu aberto.",
+   "icone": "💎",
+   "id": "cristal_celeste",
+   "nome": "Cristal Celeste",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva que cresce onde o vento passa cantando.",
+   "icone": "🌿",
+   "id": "erva_celeste",
+   "nome": "Erva Celeste",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira clara e leve das árvores do arquipélago.",
+   "icone": "🪵",
+   "id": "madeira_celeste",
+   "nome": "Madeira Celeste",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Nuvem densa o bastante para minerar e forjar.",
+   "icone": "☁",
+   "id": "nuvem_solidificada",
+   "nome": "Nuvem Solidificada",
+   "tipo": "material"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.01
+   },
+   "descricao": "Chá de ervas celestes: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_celeste",
+   "nome": "Chá Celeste",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto de penas celestes com forro de nuvem.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_celeste",
+   "nome": "Manto Celeste",
+   "stats": {
+    "critico": 0.04,
+    "defesa": 19,
+    "hp": 84
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal celeste lapidado que sussurra o vento.",
+   "espaco": "colar",
+   "icone": "💎",
+   "id": "amuleto_celeste",
+   "nome": "Amuleto Celeste",
+   "stats": {
+    "dano": 17,
+    "mp": 74
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de nuvem solidificada com asas de pena.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_celeste",
+   "nome": "Elmo Celeste",
+   "stats": {
+    "defesa": 17,
+    "hp": 70
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Essência fria de um cavaleiro que ainda guarda as ruas.",
+   "icone": "👻",
+   "id": "essencia_espectral",
+   "nome": "Essência Espectral",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pedra viva arrancada de uma gárgula do castelo partido.",
+   "icone": "🗿",
+   "id": "pedra_gargula",
+   "nome": "Pedra de Gárgula",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Página de um grimório real que sussurra sozinha.",
+   "icone": "📄",
+   "id": "pagina_perdida",
+   "nome": "Página Perdida",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fragmento dourado da coroa do Rei Esquecido.",
+   "icone": "👑",
+   "id": "fragmento_coroa",
+   "nome": "Fragmento da Coroa",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal violeta que guarda a luz dos mortos.",
+   "icone": "🔮",
+   "id": "cristal_espectral",
+   "nome": "Cristal Espectral",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva pálida que floresce sobre o memorial.",
+   "icone": "🌿",
+   "id": "erva_memorial",
+   "nome": "Erva Memorial",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira seca das árvores mortas do reino.",
+   "icone": "🪵",
+   "id": "madeira_morta",
+   "nome": "Madeira Morta",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pedra lavrada das ruínas do reino esquecido.",
+   "icone": "🧱",
+   "id": "pedra_reino",
+   "nome": "Pedra do Reino",
+   "tipo": "material"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.012
+   },
+   "descricao": "Chá de ervas memoriais: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_memorial",
+   "nome": "Chá Memorial",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto dos estandartes fantasma da corte esquecida.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_reino",
+   "nome": "Manto do Reino",
+   "stats": {
+    "critico": 0.045,
+    "defesa": 22,
+    "hp": 96
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal espectral lapidado com um fragmento de página real.",
+   "espaco": "colar",
+   "icone": "🔮",
+   "id": "amuleto_reino",
+   "nome": "Amuleto do Reino",
+   "stats": {
+    "dano": 20,
+    "mp": 84
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de pedra de gárgula com chifres da corte antiga.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_reino",
+   "nome": "Elmo do Reino",
+   "stats": {
+    "defesa": 20,
+    "hp": 80
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Núcleo pulsante arrancado de um devorador do vazio.",
+   "icone": "🌀",
+   "id": "nucleo_vazio",
+   "nome": "Núcleo do Vazio",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Selo de obsidiana dos cultistas umbrais.",
+   "icone": "🔮",
+   "id": "selo_umbral",
+   "nome": "Selo Umbral",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Garra de obsidiana de uma besta abissal.",
+   "icone": "🦇",
+   "id": "garra_abissal",
+   "nome": "Garra Abissal",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Coração violeta que pulsa no peito do Senhor Abissal.",
+   "icone": "💜",
+   "id": "coracao_abismo",
+   "nome": "Coração do Abismo",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal violeta que guarda a luz do abismo.",
+   "icone": "💎",
+   "id": "cristal_violeta",
+   "nome": "Cristal Violeta",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva escura que floresce na luz das lanternas.",
+   "icone": "🌿",
+   "id": "erva_umbral",
+   "nome": "Erva Umbral",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira negra das árvores de sombra.",
+   "icone": "🪵",
+   "id": "madeira_sombra",
+   "nome": "Madeira de Sombra",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pedra de obsidiana lavrada das pontes do abismo.",
+   "icone": "🧱",
+   "id": "pedra_abissal",
+   "nome": "Pedra Abissal",
+   "tipo": "material"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.014
+   },
+   "descricao": "Chá de ervas umbrais: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_umbral",
+   "nome": "Chá Umbral",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto dos estandartes violeta da vila das sombras.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_abissal",
+   "nome": "Manto Abissal",
+   "stats": {
+    "critico": 0.05,
+    "defesa": 25,
+    "hp": 108
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal violeta lapidado com um núcleo do vazio.",
+   "espaco": "colar",
+   "icone": "🔮",
+   "id": "amuleto_abissal",
+   "nome": "Amuleto Abissal",
+   "stats": {
+    "dano": 23,
+    "mp": 94
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de obsidiana com chifres da besta abissal.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_abissal",
+   "nome": "Elmo Abissal",
+   "stats": {
+    "defesa": 23,
+    "hp": 90
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Núcleo dourado que pulsa no peito de uma sentinela celestial.",
+   "icone": "🌅",
+   "id": "nucleo_aurora",
+   "nome": "Núcleo da Aurora",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Pena macia e luminosa de um querubim guardião.",
+   "icone": "🪶",
+   "id": "pena_querubim",
+   "nome": "Pena de Querubim",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Fragmento quente de uma estrela viva do jardim celeste.",
+   "icone": "⭐",
+   "id": "fragmento_estrela",
+   "nome": "Fragmento de Estrela",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Coração radiante do Supremo Guardião do Trono.",
+   "icone": "💛",
+   "id": "coracao_trono",
+   "nome": "Coração do Trono",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Cristal rosé que guarda a luz do amanhecer eterno.",
+   "icone": "💎",
+   "id": "cristal_aurora",
+   "nome": "Cristal da Aurora",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Erva dourada que floresce ao primeiro raio do amanhecer.",
+   "icone": "🌿",
+   "id": "erva_amanhecer",
+   "nome": "Erva do Amanhecer",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Madeira clara e perfumada das árvores da aurora.",
+   "icone": "🪵",
+   "id": "madeira_aurora",
+   "nome": "Madeira da Aurora",
+   "tipo": "material"
+  },
+  {
+   "descricao": "Mármore dourado lavrado das pontes do palácio celestial.",
+   "icone": "🧱",
+   "id": "pedra_dourada",
+   "nome": "Pedra Dourada",
+   "tipo": "material"
+  },
+  {
+   "buff": {
+    "duracao": 240,
+    "stat": "regen",
+    "valor": 0.016
+   },
+   "descricao": "Chá de ervas do amanhecer: regenera HP por 4 min.",
+   "icone": "🍵",
+   "id": "cha_amanhecer",
+   "nome": "Chá do Amanhecer",
+   "tipo": "consumivel"
+  },
+  {
+   "descricao": "Manto dos estandartes dourados da vila do amanhecer.",
+   "espaco": "costas",
+   "icone": "🧥",
+   "id": "manto_trono",
+   "nome": "Manto do Trono",
+   "stats": {
+    "critico": 0.06,
+    "defesa": 28,
+    "hp": 122
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Cristal da aurora lapidado com um núcleo radiante.",
+   "espaco": "colar",
+   "icone": "🔮",
+   "id": "amuleto_trono",
+   "nome": "Amuleto do Trono",
+   "stats": {
+    "dano": 26,
+    "mp": 106
+   },
+   "tipo": "equipamento"
+  },
+  {
+   "descricao": "Elmo de mármore dourado com asas de querubim.",
+   "espaco": "cabeca",
+   "icone": "👑",
+   "id": "elmo_trono",
+   "nome": "Elmo do Trono",
+   "stats": {
+    "defesa": 26,
+    "hp": 102
+   },
+   "tipo": "equipamento"
+  }
+ ],
+ "raridades": {
+  "comum": {
+   "atributos_aleatorios": 0,
+   "cor": "#B9C6D2",
+   "multiplicador": 1.0,
+   "nome": "Comum"
+  },
+  "epico": {
+   "atributos_aleatorios": 3,
+   "cor": "#A78BFA",
+   "multiplicador": 2.1,
+   "nome": "Épico"
+  },
+  "incomum": {
+   "atributos_aleatorios": 1,
+   "cor": "#3ECF6E",
+   "multiplicador": 1.25,
+   "nome": "Incomum"
+  },
+  "lendario": {
+   "atributos_aleatorios": 3,
+   "cor": "#E8B84B",
+   "multiplicador": 2.8,
+   "nome": "Lendário"
+  },
+  "raro": {
+   "atributos_aleatorios": 2,
+   "cor": "#38BDF8",
+   "multiplicador": 1.6,
+   "nome": "Raro"
+  }
+ }
+}

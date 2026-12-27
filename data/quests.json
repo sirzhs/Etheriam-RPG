@@ -1,0 +1,950 @@
+{
+ "_nota": "Missoes v0.17.0 Andares 1-10, torre completa (valores PROVISORIOS). Principais em cadeia por andar ate o final no Trono Celestial; secundarias aceitas no diario (pausa > Missoes) ou com NPCs.",
+ "principal": [
+  {
+   "alvo": "mira",
+   "descricao": "Fale com Mira, a Guia, na vila.",
+   "id": "m1_mira",
+   "nome": "Despertar no Vale",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 20,
+    "xp": 30
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "slime",
+   "descricao": "Derrote 5 Slimes do Vale.",
+   "id": "m2_slimes",
+   "nome": "Slimes nos campos",
+   "qtd": 5,
+   "recompensa": {
+    "moedas": 40,
+    "pocao_hp": 2,
+    "xp": 80
+   },
+   "tipo": "cacada"
+  },
+  {
+   "alvo": "lobo",
+   "descricao": "Derrote 4 Lobos Cinzentos.",
+   "id": "m3_lobos",
+   "nome": "Lobos do caminho",
+   "qtd": 4,
+   "recompensa": {
+    "moedas": 70,
+    "pocao_mp": 2,
+    "xp": 140
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 5 Gelatinas de Slime e 3 Ervas Curativas (entregues ao concluir).",
+   "id": "m4_coleta",
+   "itens": {
+    "erva_curativa": 3,
+    "gelatina_slime": 5
+   },
+   "nome": "Ingredientes do Vale",
+   "recompensa": {
+    "item": "anel_precisao",
+    "moedas": 90,
+    "raridade": "incomum",
+    "xp": 160
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "ruinas_nordeste",
+   "descricao": "Explore as Ruínas Antigas, no nordeste do Vale.",
+   "id": "m5_ruinas",
+   "nome": "Ecos das Ruínas Antigas",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 120,
+    "xp": 220
+   },
+   "tipo": "explorar"
+  },
+  {
+   "alvo": "guardiao_vale",
+   "descricao": "Derrote o Guardião do Vale (Elite Nv. 8) que guarda o portal. Cuidado: ele enfurece e golpeia o chão em área — saia do círculo!",
+   "id": "m6_guardiao",
+   "nome": "O Guardião do Vale",
+   "qtd": 1,
+   "recompensa": {
+    "item": "reliquia_guardiao",
+    "moedas": 250,
+    "raridade": "raro",
+    "xp": 400
+   },
+   "tipo": "cacada"
+  },
+  {
+   "alvo": "portal",
+   "descricao": "Toque o portal ao norte para despertar a passagem à Floresta de Lúmen.",
+   "id": "m7_portal",
+   "nome": "O portal desperta",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 200,
+    "xp": 300
+   },
+   "tipo": "portal"
+  }
+ ],
+ "principal10": [
+  {
+   "alvo": "serena",
+   "descricao": "Fale com Serena, a Guia do Amanhecer, na Vila do Amanhecer. O céu daqui nunca escurece de vez.",
+   "id": "f10_chegada",
+   "nome": "O amanhecer eterno",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1280,
+    "pocao_hp": 2,
+    "xp": 2700
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "sentinela_celestial",
+   "descricao": "Derrote 6 Sentinelas Celestiais das pontes douradas. Elas telegrafam o golpe pesado — saia do círculo!",
+   "id": "f10_cacada",
+   "nome": "Sentinelas do amanhecer",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 1800,
+    "pocao_mp": 2,
+    "xp": 3750
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Cristais da Aurora e 3 Ervas do Amanhecer para Serena acender as lamparinas da celebração.",
+   "id": "f10_cristais",
+   "itens": {
+    "cristal_aurora": 4,
+    "erva_amanhecer": 3
+   },
+   "nome": "Lamparinas da celebração",
+   "recompensa": {
+    "moedas": 1500,
+    "pocao_hp": 2,
+    "xp": 3850
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "supremo_guardiao_trono",
+   "descricao": "Cruze as pontes douradas e derrote o Supremo Guardião do Trono (Elite Nv. 55) na arena do trono. Ele invoca guardas, telegrafa o golpe, o sopro radiante e as zonas de luz — saia da área marcada!",
+   "id": "f10_supremo",
+   "nome": "O Supremo Guardião do Trono",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_trono",
+    "moedas": 5200,
+    "raridade": "epico",
+    "xp": 9200
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal2": [
+  {
+   "alvo": "lia",
+   "descricao": "Fale com Lia, a Sábia, no acampamento da Floresta de Lúmen.",
+   "id": "f2_mira_lia",
+   "nome": "Luzes da Floresta",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 150,
+    "xp": 250
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "espirito_lumen",
+   "descricao": "Derrote 6 Espíritos de Lúmen.",
+   "id": "f2_espiritos",
+   "nome": "Espíritos inquietos",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 260,
+    "pocao_mp": 2,
+    "xp": 520
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 5 Essências de Lúmen.",
+   "id": "f2_essencia",
+   "itens": {
+    "essencia_lumen": 5
+   },
+   "nome": "Essência para o acampamento",
+   "recompensa": {
+    "item": "amuleto_lumen",
+    "moedas": 300,
+    "raridade": "raro",
+    "xp": 560
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardiao_floresta",
+   "descricao": "Derrote o Guardião da Floresta (Elite) na clareira ao nordeste. Ele também enfurece e golpeia o chão — saia do círculo!",
+   "id": "f2_guardiao",
+   "nome": "O Guardião da Floresta",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_lumen",
+    "moedas": 600,
+    "raridade": "epico",
+    "xp": 1100
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal3": [
+  {
+   "alvo": "dalia",
+   "descricao": "Fale com Dalia, Capitã da Mina, no acampamento de mineração das Montanhas de Drakmor.",
+   "id": "f3_chegada",
+   "nome": "Ventos de Drakmor",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 350,
+    "pocao_hp": 2,
+    "xp": 700
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "lobo_neve",
+   "descricao": "Derrote 6 Lobos das Neves que rondam as encostas e o caminho da mina.",
+   "id": "f3_cacada",
+   "nome": "Lobos nas encostas",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 480,
+    "pocao_mp": 2,
+    "xp": 950
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 5 Cristais de Drakmor e 4 Minérios de Drakmor (caverna de cristal, encostas e golems ajudam).",
+   "id": "f3_cristais",
+   "itens": {
+    "cristal_drakmor": 5,
+    "minerio_drakmor": 4
+   },
+   "nome": "Cristais e minério",
+   "recompensa": {
+    "item": "amuleto_drakmor",
+    "moedas": 550,
+    "raridade": "epico",
+    "xp": 1050
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardiao_drakmor",
+   "descricao": "Atravesse as Ruínas do Dragão e derrote o Guardião de Drakmor (Elite Nv. 20) no Pico do Guardião. Ele telegrafa o sopro gelado em cone e o golpe no chão — saia da área marcada!",
+   "id": "f3_guardiao",
+   "nome": "O Guardião de Drakmor",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_drakmor",
+    "moedas": 1200,
+    "raridade": "epico",
+    "xp": 2200
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal4": [
+  {
+   "alvo": "amira",
+   "descricao": "Fale com Amira, a Guia do Oásis, na vila do Deserto de Sahr.",
+   "id": "f4_chegada",
+   "nome": "Areias de Sahr",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 450,
+    "pocao_hp": 2,
+    "xp": 900
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "escorpiao_areia",
+   "descricao": "Derrote 6 Escorpiões de Areia que rondam as dunas e o palmeiral. Eles circulam antes de picar!",
+   "id": "f4_cacada",
+   "nome": "Ferrões nas dunas",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 620,
+    "pocao_mp": 2,
+    "xp": 1250
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 5 Cristais de Sahr e 4 Frutas de Cacto (cânion, lago de miragem e cactos do oásis ajudam).",
+   "id": "f4_cristais",
+   "itens": {
+    "cristal_sahr": 5,
+    "fruta_cacto": 4
+   },
+   "nome": "Luz do meio-dia",
+   "recompensa": {
+    "item": "amuleto_sahr",
+    "moedas": 720,
+    "raridade": "epico",
+    "xp": 1400
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardiao_sahr",
+   "descricao": "Atravesse as ruínas da pirâmide e derrote o Guardião de Sahr (Elite Nv. 25), a esfinge de areia. Ele telegrafa a tempestade em cone e o golpe no chão — saia da área marcada!",
+   "id": "f4_guardiao",
+   "nome": "O Guardião de Sahr",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_sahr",
+    "moedas": 1600,
+    "raridade": "epico",
+    "xp": 3000
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal5": [
+  {
+   "alvo": "lira",
+   "descricao": "Fale com Lira, a Guia das Palafitas, na vila do Pântano das Sombras.",
+   "id": "f5_chegada",
+   "nome": "Névoa sobre as palafitas",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 560,
+    "pocao_hp": 2,
+    "xp": 1150
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "sapo_venenoso",
+   "descricao": "Derrote 6 Sapos Venenosos do bosque e das margens. Eles saltam e cospem veneno — antídoto ajuda!",
+   "id": "f5_cacada",
+   "nome": "Sapos na passarela",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 780,
+    "pocao_mp": 2,
+    "xp": 1600
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Lótus Negras e 5 Cogumelos Luminosos (Lago Negro e bosque de cogumelos ajudam).",
+   "id": "f5_lotus",
+   "itens": {
+    "cogumelo_luminoso": 5,
+    "lotus_negra": 4
+   },
+   "nome": "Luz da lótus negra",
+   "recompensa": {
+    "item": "amuleto_pantano",
+    "moedas": 900,
+    "raridade": "epico",
+    "xp": 1800
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardia_pantano",
+   "descricao": "Atravesse o templo afundado e derrote a Guardiã do Pântano (Elite Nv. 30), a bruxa-rainha sapo. Ela telegrafa poças de veneno e o cone tóxico — saia da área marcada!",
+   "id": "f5_guardia",
+   "nome": "A Guardiã do Pântano",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_pantano",
+    "moedas": 2000,
+    "raridade": "epico",
+    "xp": 3800
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal6": [
+  {
+   "alvo": "vera",
+   "descricao": "Fale com Vera, a Guia das Brasas, na cidade de obsidiana das Terras de Ignis.",
+   "id": "f6_chegada",
+   "nome": "Brasas sobre a obsidiana",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 700,
+    "pocao_hp": 2,
+    "xp": 1500
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "salamandra_lava",
+   "descricao": "Derrote 6 Salamandras de Lava dos campos de cinzas e das margens do rio. Elas cospem fogo e deixam poças de lava — não fique parado nelas!",
+   "id": "f6_cacada",
+   "nome": "Salamandras nas pontes",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 980,
+    "pocao_mp": 2,
+    "xp": 2100
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Cristais de Brasa e 3 Ervas de Cinza para Orun, o domador, preparar as selas. Recompensa: montarias Cavalo e Lobo Gigante (escolha no menu de pausa)!",
+   "id": "f6_montaria",
+   "itens": {
+    "cristal_brasa": 4,
+    "erva_cinza": 3
+   },
+   "nome": "Selas para a jornada",
+   "recompensa": {
+    "moedas": 800,
+    "montaria": true,
+    "xp": 2200
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardiao_ignis",
+   "descricao": "Atravesse as agulhas de obsidiana e derrote o Guardião de Ignis (Elite Nv. 35), o dragão de lava. Ele telegrafa o sopro de fogo e as poças de lava — saia da área marcada!",
+   "id": "f6_guardiao",
+   "nome": "O Guardião de Ignis",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_ignis",
+    "moedas": 2600,
+    "raridade": "epico",
+    "xp": 5000
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal7": [
+  {
+   "alvo": "aurora",
+   "descricao": "Fale com Aurora, a Guia Celeste, na Vila Celeste do Arquipélago.",
+   "id": "f7_chegada",
+   "nome": "Ilhas sobre as nuvens",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 820,
+    "pocao_hp": 2,
+    "xp": 1750
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "harpia_celeste",
+   "descricao": "Derrote 6 Harpias Celestes dos jardins e do ninho. Elas voam e mergulham — e se cair da ilha, o vento te devolve sem perda!",
+   "id": "f7_cacada",
+   "nome": "Harpias nas correntes",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 1150,
+    "pocao_mp": 2,
+    "xp": 2450
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Cristais Celestes e 3 Ervas Celestes para Aurora reacender os faróis das pontes.",
+   "id": "f7_cristais",
+   "itens": {
+    "cristal_celeste": 4,
+    "erva_celeste": 3
+   },
+   "nome": "Faróis do arquipélago",
+   "recompensa": {
+    "moedas": 950,
+    "pocao_hp": 2,
+    "xp": 2550
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "guardiao_celeste",
+   "descricao": "Cruze a Ilha do Limiar e derrote o Guardião Celeste (Elite Nv. 40), o serafim de nuvem. Ele telegrafa o sopro de vento, as rajadas e os círculos — saia da área marcada!",
+   "id": "f7_guardiao",
+   "nome": "O Guardião Celeste",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_celeste",
+    "moedas": 3100,
+    "raridade": "epico",
+    "xp": 5800
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal8": [
+  {
+   "alvo": "lysandra",
+   "descricao": "Fale com Lysandra, a Historiadora Fantasma, na Praça da Fonte do Reino Esquecido.",
+   "id": "f8_chegada",
+   "nome": "O reino que ninguém lembra",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 980,
+    "pocao_hp": 2,
+    "xp": 2100
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "cavaleiro_espectral",
+   "descricao": "Derrote 6 Cavaleiros Espectrais das ruas assombradas. Eles investem em linha reta — desvie da investida!",
+   "id": "f8_cacada",
+   "nome": "Patrulha dos mortos",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 1380,
+    "pocao_mp": 2,
+    "xp": 2950
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Cristais Espectrais e 3 Ervas Memoriais para Lysandra reacender as lanternas da praça.",
+   "id": "f8_cristais",
+   "itens": {
+    "cristal_espectral": 4,
+    "erva_memorial": 3
+   },
+   "nome": "Lanternas da memória",
+   "recompensa": {
+    "moedas": 1150,
+    "pocao_hp": 2,
+    "xp": 3050
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "rei_esquecido",
+   "descricao": "Cruze o castelo partido e derrote o Rei Esquecido (Elite Nv. 45) nas ruínas do trono. Ele invoca a guarda, telegrafa o golpe, o sopro espectral e os círculos — saia da área marcada!",
+   "id": "f8_rei",
+   "nome": "O Rei Esquecido",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_reino",
+    "moedas": 3800,
+    "raridade": "epico",
+    "xp": 7000
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "principal9": [
+  {
+   "alvo": "vesper",
+   "descricao": "Fale com Vesper, a Guia do Abismo, na Vila das Sombras. Sua lanterna acende sozinha aqui.",
+   "id": "f9_chegada",
+   "nome": "A luz no abismo",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1120,
+    "pocao_hp": 2,
+    "xp": 2400
+   },
+   "tipo": "falar"
+  },
+  {
+   "alvo": "devorador_vazio",
+   "descricao": "Derrote 6 Devoradores do Vazio das fendas. Eles investem de boca aberta — desvie da investida!",
+   "id": "f9_cacada",
+   "nome": "Bocas do vazio",
+   "qtd": 6,
+   "recompensa": {
+    "moedas": 1580,
+    "pocao_mp": 2,
+    "xp": 3350
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Junte 4 Cristais Violeta e 3 Ervas Umbrais para Vesper reacender as lanternas da vila.",
+   "id": "f9_cristais",
+   "itens": {
+    "cristal_violeta": 4,
+    "erva_umbral": 3
+   },
+   "nome": "Lanternas do abismo",
+   "recompensa": {
+    "moedas": 1320,
+    "pocao_hp": 2,
+    "xp": 3450
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "senhor_abissal",
+   "descricao": "Cruze as pontes de obsidiana e derrote o Senhor Abissal (Elite Nv. 50) na arena. Ele invoca servos, telegrafa o golpe, o sopro do vazio e as zonas que puxam — saia da área marcada!",
+   "id": "f9_senhor",
+   "nome": "O Senhor Abissal",
+   "qtd": 1,
+   "recompensa": {
+    "item": "manto_abissal",
+    "moedas": 4400,
+    "raridade": "epico",
+    "xp": 8000
+   },
+   "tipo": "cacada"
+  }
+ ],
+ "secundarias": [
+  {
+   "descricao": "Colete 6 Ervas Curativas para a comerciante Lina.",
+   "id": "s1_ervas",
+   "itens": {
+    "erva_curativa": 6
+   },
+   "nome": "Ervas para Lina",
+   "npc": "lina",
+   "recompensa": {
+    "moedas": 110,
+    "xp": 120
+   },
+   "tipo": "coleta"
+  },
+  {
+   "descricao": "Colete 5 Presas de Lobo para o ferreiro Breno.",
+   "id": "s2_presas",
+   "itens": {
+    "presa_lobo": 5
+   },
+   "nome": "Presas para Breno",
+   "npc": "breno",
+   "recompensa": {
+    "moedas": 140,
+    "xp": 160
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "tomas",
+   "descricao": "Leve o recado de Mira ao ancião Tomás, na vila.",
+   "id": "s3_entrega",
+   "nome": "Recado ao ancião",
+   "npc": "mira",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 80,
+    "pocao_hp": 1,
+    "xp": 90
+   },
+   "tipo": "entrega"
+  },
+  {
+   "alvo": "slime",
+   "descricao": "Derrote mais 8 Slimes do Vale.",
+   "id": "s4_cacada_slimes",
+   "nome": "Limpeza dos campos",
+   "npc": "tomas",
+   "qtd": 8,
+   "recompensa": {
+    "moedas": 130,
+    "xp": 180
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Colete 6 Fragmentos de Pedra.",
+   "id": "s5_fragmentos",
+   "itens": {
+    "fragmento_pedra": 6
+   },
+   "nome": "Pedras das ruínas",
+   "npc": "breno",
+   "recompensa": {
+    "moedas": 150,
+    "xp": 170
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "cogumelo_brilhante",
+   "descricao": "Derrote 5 Cogumelos Brilhantes.",
+   "id": "s6_cogumelos",
+   "nome": "Cogumelos demais",
+   "npc": "lia",
+   "qtd": 5,
+   "recompensa": {
+    "moedas": 280,
+    "xp": 480
+   },
+   "tipo": "cacada"
+  },
+  {
+   "descricao": "Colete 6 Esporos Brilhantes.",
+   "id": "s7_esporos",
+   "itens": {
+    "esporo_brilhante": 6
+   },
+   "nome": "Luz para o acampamento",
+   "npc": "lia",
+   "recompensa": {
+    "moedas": 320,
+    "pocao_hp": 2,
+    "xp": 500
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "caverna_cristal",
+   "descricao": "Explore a entrada da Caverna de Cristal, a oeste, cruzando a ponte sobre o abismo.",
+   "id": "s8_caverna",
+   "nome": "Luz sob a montanha",
+   "npc": "dalia",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 420,
+    "pocao_mp": 2,
+    "xp": 800
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Escamas de Wyvern para o ferreiro Borin forjar elmos de Drakmor.",
+   "id": "s9_escamas",
+   "itens": {
+    "escama_wyvern": 5
+   },
+   "nome": "Escamas para Borin",
+   "npc": "borin",
+   "recompensa": {
+    "item": "elmo_drakmor",
+    "moedas": 500,
+    "raridade": "raro",
+    "xp": 900
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "lago_miragem",
+   "descricao": "Explore o Lago de Miragem, ao norte das dunas — dizem que ele brilha sem ter água.",
+   "id": "s10_miragem",
+   "nome": "O lago que não existe",
+   "npc": "amira",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 560,
+    "pocao_mp": 2,
+    "xp": 1100
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Bandagens Antigas das Múmias Guardiãs para o ferreiro Karim reforjar elmos de Sahr.",
+   "id": "s11_bandagens",
+   "itens": {
+    "bandagem_antiga": 5
+   },
+   "nome": "Linho para Karim",
+   "npc": "karim",
+   "recompensa": {
+    "item": "elmo_sahr",
+    "moedas": 650,
+    "raridade": "raro",
+    "xp": 1200
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "templo_afundado",
+   "descricao": "Explore o Templo Afundado, a leste dos poços de veneno — dizem que os espíritos ainda cantam lá.",
+   "id": "s12_templo",
+   "nome": "Ecos do templo afundado",
+   "npc": "lira",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 700,
+    "pocao_mp": 2,
+    "xp": 1400
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Couros de Crocodilo Sombrio para o ferreiro Bento reforjar elmos do pântano.",
+   "id": "s13_couro",
+   "itens": {
+    "couro_crocodilo": 5
+   },
+   "nome": "Couro para Bento",
+   "npc": "bento",
+   "recompensa": {
+    "item": "elmo_pantano",
+    "moedas": 820,
+    "raridade": "raro",
+    "xp": 1500
+   },
+   "tipo": "coleta"
+  },
+  {
+   "descricao": "Colete 5 Obsidianas das agulhas e veios para o ferreiro Torin reforjar elmos de Ignis.",
+   "id": "s14_obsidiana",
+   "itens": {
+    "obsidiana": 5
+   },
+   "nome": "Obsidiana para Torin",
+   "npc": "torin",
+   "recompensa": {
+    "item": "elmo_ignis",
+    "moedas": 1000,
+    "raridade": "raro",
+    "xp": 1900
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "ninho_dragao",
+   "descricao": "Explore o Ninho do Dragão, a oeste das agulhas — ovos quentes e penas de harpia por toda parte.",
+   "id": "s15_ninho",
+   "nome": "Ecos do ninho",
+   "npc": "vera",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 900,
+    "pocao_mp": 2,
+    "xp": 1800
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Penas Celestes para o ferreiro Ícaro reforjar elmos do arquipélago.",
+   "id": "s16_pena",
+   "itens": {
+    "pena_celeste": 5
+   },
+   "nome": "Penas para Ícaro",
+   "npc": "icaro",
+   "recompensa": {
+    "item": "elmo_celeste",
+    "moedas": 1180,
+    "raridade": "raro",
+    "xp": 2200
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "observatorio_celeste",
+   "descricao": "Explore o Observatório Celeste, a leste da Ilha das Correntes — Téo jura que dá para ver o Andar 8 de lá.",
+   "id": "s17_observatorio",
+   "nome": "Olhos no céu",
+   "npc": "teo",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1050,
+    "pocao_mp": 2,
+    "xp": 2100
+   },
+   "tipo": "explorar"
+  },
+  {
+   "alvo": "arquivos_secretos",
+   "descricao": "Explore os Arquivos Secretos, atrás da Biblioteca Esquecida a oeste — Elias jura que o nome do rei ainda está lá.",
+   "id": "s18_arquivos",
+   "nome": "O nome apagado",
+   "npc": "elias",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1250,
+    "pocao_mp": 2,
+    "xp": 2550
+   },
+   "tipo": "explorar"
+  },
+  {
+   "alvo": "",
+   "descricao": "Leia 4 Tábuas de Memória espalhadas pelo reino (praça, biblioteca, cemitério, castelo...) e devolva a história a Lysandra.",
+   "id": "s19_tabuas",
+   "nome": "Tábuas de Memória",
+   "npc": "lysandra",
+   "qtd": 4,
+   "recompensa": {
+    "item": "elmo_reino",
+    "moedas": 1400,
+    "raridade": "raro",
+    "xp": 2650
+   },
+   "tipo": "tabua"
+  },
+  {
+   "alvo": "santuario_umbral",
+   "descricao": "Explore o Santuário Umbral, a oeste — Noctis jura que a lanterna eterna nunca apaga.",
+   "id": "s20_santuario",
+   "nome": "A lanterna eterna",
+   "npc": "noctis",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1420,
+    "pocao_mp": 2,
+    "xp": 2900
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Garras Abissais para o ferreiro Morvain reforjar elmos de obsidiana.",
+   "id": "s21_garras",
+   "itens": {
+    "garra_abissal": 5
+   },
+   "nome": "Garras para Morvain",
+   "npc": "morvain",
+   "recompensa": {
+    "item": "elmo_abissal",
+    "moedas": 1620,
+    "raridade": "raro",
+    "xp": 3050
+   },
+   "tipo": "coleta"
+  },
+  {
+   "alvo": "observatorio_trono",
+   "descricao": "Explore o Observatório Celestial, a leste — Orion mapeia as estrelas do amanhecer.",
+   "id": "s22_observatorio",
+   "nome": "Estrelas do amanhecer",
+   "npc": "orion",
+   "qtd": 1,
+   "recompensa": {
+    "moedas": 1620,
+    "pocao_mp": 2,
+    "xp": 3250
+   },
+   "tipo": "explorar"
+  },
+  {
+   "descricao": "Colete 5 Fragmentos de Estrela para o ferreiro Aurélio reforjar elmos do trono.",
+   "id": "s23_fragmentos",
+   "itens": {
+    "fragmento_estrela": 5
+   },
+   "nome": "Fragmentos para Aurélio",
+   "npc": "aurelio",
+   "recompensa": {
+    "item": "elmo_trono",
+    "moedas": 1840,
+    "raridade": "raro",
+    "xp": 3400
+   },
+   "tipo": "coleta"
+  }
+ ]
+}

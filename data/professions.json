@@ -1,0 +1,1723 @@
+{
+ "_nota": "v0.8.0 Profissoes e fabricacao (Doc 05). 7 profissoes independentes da classe (aprovado). Fabricacao SEMPRE produz, receita nunca se perde, 5 qualidades. Valores PROVISORIOS de prototipo.",
+ "coleta": {
+  "arvore": {
+   "base": [
+    {
+     "id": "madeira_carvalho",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.35,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌳",
+   "nome": "Árvore Frondosa",
+   "profissao": "lenhador",
+   "respawn": 60,
+   "rotulo": "🪓 Cortar",
+   "xp": 12
+  },
+  "arvore_aurora": {
+   "base": [
+    {
+     "id": "madeira_aurora",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌳",
+   "nome": "Árvore da Aurora",
+   "profissao": "lenhador",
+   "respawn": 90,
+   "rotulo": "🪓 Cortar",
+   "xp": 52
+  },
+  "arvore_brejo": {
+   "base": [
+    {
+     "id": "madeira_brejo",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "fibra_vegetal",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.28,
+    "chance_nivel": 0.02,
+    "id": "cogumelo_luminoso"
+   },
+   "icone": "🌳",
+   "nome": "Árvore do Brejo",
+   "profissao": "lenhador",
+   "respawn": 75,
+   "rotulo": "🪓 Cortar",
+   "xp": 28
+  },
+  "arvore_carbonizada": {
+   "base": [
+    {
+     "id": "madeira_carbonizada",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "fibra_vegetal",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.28,
+    "chance_nivel": 0.02,
+    "id": "erva_cinza"
+   },
+   "icone": "🌳",
+   "nome": "Árvore Carbonizada",
+   "profissao": "lenhador",
+   "respawn": 80,
+   "rotulo": "🪓 Cortar",
+   "xp": 34
+  },
+  "arvore_celeste": {
+   "base": [
+    {
+     "id": "madeira_celeste",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌳",
+   "nome": "Árvore Celeste",
+   "profissao": "lenhador",
+   "respawn": 75,
+   "rotulo": "🪓 Cortar",
+   "xp": 34
+  },
+  "arvore_lumen": {
+   "base": [
+    {
+     "id": "madeira_lumen",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.25,
+    "chance_nivel": 0.02,
+    "id": "essencia_lumen"
+   },
+   "icone": "🌲",
+   "nome": "Árvore de Lúmen",
+   "profissao": "lenhador",
+   "respawn": 75,
+   "rotulo": "🪓 Cortar",
+   "xp": 16
+  },
+  "arvore_morta": {
+   "base": [
+    {
+     "id": "madeira_morta",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌳",
+   "nome": "Árvore Morta",
+   "profissao": "lenhador",
+   "respawn": 80,
+   "rotulo": "🪓 Cortar",
+   "xp": 40
+  },
+  "arvore_sombra": {
+   "base": [
+    {
+     "id": "madeira_sombra",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌳",
+   "nome": "Árvore de Sombra",
+   "profissao": "lenhador",
+   "respawn": 85,
+   "rotulo": "🪓 Cortar",
+   "xp": 46
+  },
+  "cacto_sahr": {
+   "base": [
+    {
+     "id": "fruta_cacto",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "agua_cacto",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.28,
+    "chance_nivel": 0.02,
+    "id": "erva_deserto"
+   },
+   "icone": "🌵",
+   "nome": "Cacto do Oásis",
+   "profissao": "alquimista",
+   "respawn": 60,
+   "rotulo": "🌵 Colher",
+   "xp": 22
+  },
+  "cogumelo_pantano_no": {
+   "base": [
+    {
+     "id": "cogumelo_luminoso",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "erva_pantano",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.16,
+    "chance_nivel": 0.015,
+    "id": "essencia_espectral"
+   },
+   "icone": "🍄",
+   "nome": "Cogumelo Luminoso",
+   "profissao": "alquimista",
+   "respawn": 65,
+   "rotulo": "🍄 Colher",
+   "xp": 28
+  },
+  "cristal_aurora_no": {
+   "base": [
+    {
+     "id": "cristal_aurora",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_luz"
+   },
+   "icone": "💎",
+   "nome": "Cristal da Aurora",
+   "profissao": "minerador",
+   "respawn": 105,
+   "rotulo": "⛏ Minerar",
+   "xp": 62
+  },
+  "cristal_brasa_no": {
+   "base": [
+    {
+     "id": "cristal_brasa",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_fogo"
+   },
+   "icone": "🔶",
+   "nome": "Cristal de Brasa",
+   "profissao": "minerador",
+   "respawn": 90,
+   "rotulo": "⛏ Minerar",
+   "xp": 40
+  },
+  "cristal_celeste_no": {
+   "base": [
+    {
+     "id": "cristal_celeste",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_luz"
+   },
+   "icone": "💎",
+   "nome": "Cristal Celeste",
+   "profissao": "minerador",
+   "respawn": 90,
+   "rotulo": "⛏ Minerar",
+   "xp": 44
+  },
+  "cristal_drakmor_no": {
+   "base": [
+    {
+     "id": "cristal_drakmor",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "pedra_gelo"
+   },
+   "icone": "💎",
+   "nome": "Cristal de Drakmor",
+   "profissao": "minerador",
+   "respawn": 85,
+   "rotulo": "💎 Extrair",
+   "xp": 24
+  },
+  "cristal_espectral_no": {
+   "base": [
+    {
+     "id": "cristal_espectral",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_sombra"
+   },
+   "icone": "🔮",
+   "nome": "Cristal Espectral",
+   "profissao": "minerador",
+   "respawn": 95,
+   "rotulo": "⛏ Minerar",
+   "xp": 50
+  },
+  "cristal_sahr_no": {
+   "base": [
+    {
+     "id": "cristal_sahr",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "pedra_fogo"
+   },
+   "icone": "🔶",
+   "nome": "Cristal de Sahr",
+   "profissao": "minerador",
+   "respawn": 85,
+   "rotulo": "🔶 Extrair",
+   "xp": 28
+  },
+  "cristal_violeta_no": {
+   "base": [
+    {
+     "id": "cristal_violeta",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_sombra"
+   },
+   "icone": "💎",
+   "nome": "Cristal Violeta",
+   "profissao": "minerador",
+   "respawn": 100,
+   "rotulo": "⛏ Minerar",
+   "xp": 56
+  },
+  "erva": {
+   "base": [
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "fruta_do_vale",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "cogumelo_saboroso"
+   },
+   "icone": "🌿",
+   "nome": "Arbusto de Ervas",
+   "profissao": "alquimista",
+   "respawn": 45,
+   "rotulo": "🌿 Colher",
+   "xp": 10
+  },
+  "erva_amanhecer_no": {
+   "base": [
+    {
+     "id": "erva_amanhecer",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "nucleo_aurora"
+   },
+   "icone": "🌿",
+   "nome": "Ervas do Amanhecer",
+   "profissao": "alquimista",
+   "respawn": 90,
+   "rotulo": "🌿 Colher",
+   "xp": 54
+  },
+  "erva_celeste_no": {
+   "base": [
+    {
+     "id": "erva_celeste",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "essencia_vento"
+   },
+   "icone": "🌿",
+   "nome": "Ervas Celestes",
+   "profissao": "alquimista",
+   "respawn": 75,
+   "rotulo": "🌿 Colher",
+   "xp": 36
+  },
+  "erva_cinza_no": {
+   "base": [
+    {
+     "id": "erva_cinza",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "cristal_brasa"
+   },
+   "icone": "🌿",
+   "nome": "Ervas de Cinza",
+   "profissao": "alquimista",
+   "respawn": 65,
+   "rotulo": "🌿 Colher",
+   "xp": 34
+  },
+  "erva_deserto_no": {
+   "base": [
+    {
+     "id": "erva_deserto",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.25,
+    "chance_nivel": 0.02,
+    "id": "fruta_cacto"
+   },
+   "icone": "🌿",
+   "nome": "Ervas do Deserto",
+   "profissao": "alquimista",
+   "respawn": 60,
+   "rotulo": "🌿 Colher",
+   "xp": 22
+  },
+  "erva_lumen": {
+   "base": [
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "cogumelo_saboroso",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "essencia_lumen"
+   },
+   "icone": "✨",
+   "nome": "Ervas de Lúmen",
+   "profissao": "alquimista",
+   "respawn": 55,
+   "rotulo": "🌿 Colher",
+   "xp": 14
+  },
+  "erva_memorial_no": {
+   "base": [
+    {
+     "id": "erva_memorial",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "essencia_espectral"
+   },
+   "icone": "🌿",
+   "nome": "Ervas Memoriais",
+   "profissao": "alquimista",
+   "respawn": 80,
+   "rotulo": "🌿 Colher",
+   "xp": 42
+  },
+  "erva_montanha": {
+   "base": [
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "flor_alpina",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.25,
+    "chance_nivel": 0.02,
+    "id": "cogumelo_saboroso"
+   },
+   "icone": "🌸",
+   "nome": "Flores Alpinas",
+   "profissao": "alquimista",
+   "respawn": 60,
+   "rotulo": "🌸 Colher",
+   "xp": 18
+  },
+  "erva_pantano_no": {
+   "base": [
+    {
+     "id": "erva_pantano",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "erva_curativa",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "lotus_negra"
+   },
+   "icone": "🌿",
+   "nome": "Ervas do Pântano",
+   "profissao": "alquimista",
+   "respawn": 60,
+   "rotulo": "🌿 Colher",
+   "xp": 28
+  },
+  "erva_umbral_no": {
+   "base": [
+    {
+     "id": "erva_umbral",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.12,
+    "chance_nivel": 0.015,
+    "id": "nucleo_vazio"
+   },
+   "icone": "🌿",
+   "nome": "Ervas Umbrais",
+   "profissao": "alquimista",
+   "respawn": 85,
+   "rotulo": "🌿 Colher",
+   "xp": 48
+  },
+  "estatua_reino_no": {
+   "base": [
+    {
+     "id": "pedra_reino",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "pedra_gargula"
+   },
+   "icone": "🗿",
+   "nome": "Estátua do Reino",
+   "profissao": "minerador",
+   "respawn": 85,
+   "rotulo": "⛏ Minerar",
+   "xp": 46
+  },
+  "lotus_negra_no": {
+   "base": [
+    {
+     "id": "lotus_negra",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.1,
+    "chance_nivel": 0.015,
+    "id": "pedra_sombra"
+   },
+   "icone": "🪷",
+   "nome": "Lótus Negra",
+   "profissao": "alquimista",
+   "respawn": 90,
+   "rotulo": "🪷 Colher",
+   "xp": 34
+  },
+  "nuvem_no": {
+   "base": [
+    {
+     "id": "nuvem_solidificada",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "nucleo_nuvem"
+   },
+   "icone": "☁",
+   "nome": "Nuvem Solidificada",
+   "profissao": "minerador",
+   "respawn": 80,
+   "rotulo": "⛏ Minerar",
+   "xp": 40
+  },
+  "obsidiana_no": {
+   "base": [
+    {
+     "id": "obsidiana",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "nucleo_obsidiana"
+   },
+   "icone": "🖤",
+   "nome": "Veio de Obsidiana",
+   "profissao": "minerador",
+   "respawn": 75,
+   "rotulo": "⛏ Minerar",
+   "xp": 34
+  },
+  "palmeira_sahr": {
+   "base": [
+    {
+     "id": "madeira_tamareira",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "tamara_dourada",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌴",
+   "nome": "Palmeira do Oásis",
+   "profissao": "lenhador",
+   "respawn": 75,
+   "rotulo": "🪓 Cortar",
+   "xp": 22
+  },
+  "pinheiro_neve": {
+   "base": [
+    {
+     "id": "madeira_pinheiro",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.3,
+    "chance_nivel": 0.02,
+    "id": "fibra_vegetal"
+   },
+   "icone": "🌲",
+   "nome": "Pinheiro Nevado",
+   "profissao": "lenhador",
+   "respawn": 75,
+   "rotulo": "🪓 Cortar",
+   "xp": 18
+  },
+  "rocha": {
+   "base": [
+    {
+     "id": "minerio_ferro",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "carvao",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.08,
+    "chance_nivel": 0.012,
+    "id": "minerio_prata"
+   },
+   "icone": "⛏",
+   "nome": "Rocha de Minério",
+   "profissao": "minerador",
+   "respawn": 60,
+   "rotulo": "⛏ Minerar",
+   "xp": 12
+  },
+  "rocha_drakmor": {
+   "base": [
+    {
+     "id": "minerio_drakmor",
+     "qtd": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "carvao",
+     "qtd": [
+      1,
+      2
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "cristal_drakmor"
+   },
+   "icone": "⛏",
+   "nome": "Veio de Drakmor",
+   "profissao": "minerador",
+   "respawn": 70,
+   "rotulo": "⛏ Minerar",
+   "xp": 20
+  },
+  "veio_abissal_no": {
+   "base": [
+    {
+     "id": "pedra_abissal",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "garra_abissal"
+   },
+   "icone": "🧱",
+   "nome": "Veio Abissal",
+   "profissao": "minerador",
+   "respawn": 90,
+   "rotulo": "⛏ Minerar",
+   "xp": 52
+  },
+  "veio_ouro_no": {
+   "base": [
+    {
+     "id": "pedra_dourada",
+     "qtd": [
+      2,
+      3
+     ]
+    }
+   ],
+   "extra": {
+    "chance_base": 0.14,
+    "chance_nivel": 0.015,
+    "id": "fragmento_estrela"
+   },
+   "icone": "🧱",
+   "nome": "Veio Dourado",
+   "profissao": "minerador",
+   "respawn": 95,
+   "rotulo": "⛏ Minerar",
+   "xp": 58
+  }
+ },
+ "profissoes": [
+  {
+   "beneficio": "Aprimoramento mais barato e com mais chance conforme o nível.",
+   "cor": "#F59E0B",
+   "descricao": "Forja armas e armaduras para qualquer classe.",
+   "icone": "🔨",
+   "id": "ferreiro",
+   "nome": "Ferreiro"
+  },
+  {
+   "beneficio": "Desconto na compra e bônus na venda conforme o nível. Ganha XP comprando e vendendo.",
+   "cor": "#E8B84B",
+   "descricao": "Negocia melhor com a Lina e com qualquer loja.",
+   "icone": "🪙",
+   "id": "comerciante",
+   "nome": "Comerciante"
+  },
+  {
+   "beneficio": "Colhe ervas com rendimento extra.",
+   "cor": "#34D399",
+   "descricao": "Prepara poções e elixires de ervas e essências.",
+   "icone": "🧪",
+   "id": "alquimista",
+   "nome": "Alquimista"
+  },
+  {
+   "beneficio": "Colhe ingredientes com rendimento extra.",
+   "cor": "#FB923C",
+   "descricao": "Cozinha comidas que dão bônus temporários.",
+   "icone": "🍲",
+   "id": "cozinheiro",
+   "nome": "Cozinheiro"
+  },
+  {
+   "beneficio": "Mais minério por rocha e chance de prata conforme o nível.",
+   "cor": "#94A3B8",
+   "descricao": "Extrai minério e carvão das rochas dos andares 1 e 2.",
+   "icone": "⛏",
+   "id": "minerador",
+   "nome": "Minerador"
+  },
+  {
+   "beneficio": "Mais madeira por árvore e fibras extras conforme o nível.",
+   "cor": "#4ADE80",
+   "descricao": "Corta madeira das árvores dos andares 1 e 2.",
+   "icone": "🪓",
+   "id": "lenhador",
+   "nome": "Lenhador"
+  },
+  {
+   "beneficio": "Pedras e acessórios de qualidade melhor conforme o nível.",
+   "cor": "#C084FC",
+   "descricao": "Cria acessórios e lapida pedras mágicas de encantamento.",
+   "icone": "💎",
+   "id": "artesao",
+   "nome": "Artesão"
+  }
+ ],
+ "qualidades": [
+  {
+   "cor": "#B9C6D2",
+   "id": "simples",
+   "mult": 0.9,
+   "nome": "Simples"
+  },
+  {
+   "cor": "#3ECF6E",
+   "id": "boa",
+   "mult": 1.0,
+   "nome": "Boa"
+  },
+  {
+   "cor": "#38BDF8",
+   "id": "excelente",
+   "mult": 1.15,
+   "nome": "Excelente"
+  },
+  {
+   "cor": "#A78BFA",
+   "id": "superior",
+   "mult": 1.35,
+   "nome": "Superior"
+  },
+  {
+   "cor": "#E8B84B",
+   "id": "obra_prima",
+   "mult": 1.6,
+   "nome": "Obra-prima"
+  }
+ ],
+ "receitas": [
+  {
+   "id": "r_espada",
+   "materiais": {
+    "carvao": 1,
+    "madeira_carvalho": 1,
+    "minerio_ferro": 4
+   },
+   "nivel_min": 1,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "espada_forjada",
+   "xp": 18
+  },
+  {
+   "id": "r_adagas",
+   "materiais": {
+    "carvao": 1,
+    "minerio_ferro": 3,
+    "presa_lobo": 1
+   },
+   "nivel_min": 1,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "adagas_forjadas",
+   "xp": 18
+  },
+  {
+   "id": "r_arco",
+   "materiais": {
+    "fibra_vegetal": 2,
+    "madeira_carvalho": 3,
+    "minerio_ferro": 1
+   },
+   "nivel_min": 1,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "arco_forjado",
+   "xp": 18
+  },
+  {
+   "id": "r_cajado",
+   "materiais": {
+    "essencia_lumen": 1,
+    "madeira_carvalho": 2,
+    "minerio_prata": 1
+   },
+   "nivel_min": 2,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "cajado_forjado",
+   "xp": 22
+  },
+  {
+   "id": "r_armadura",
+   "materiais": {
+    "carvao": 2,
+    "minerio_ferro": 6,
+    "pele_lobo": 2
+   },
+   "nivel_min": 2,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "armadura_forjada",
+   "xp": 26
+  },
+  {
+   "id": "r_elmo",
+   "materiais": {
+    "carvao": 1,
+    "minerio_ferro": 3
+   },
+   "nivel_min": 1,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_forjado",
+   "xp": 16
+  },
+  {
+   "id": "r_botas",
+   "materiais": {
+    "fibra_vegetal": 1,
+    "minerio_ferro": 2,
+    "pele_lobo": 2
+   },
+   "nivel_min": 1,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "botas_reforcadas",
+   "xp": 16
+  },
+  {
+   "id": "r_pocao_hp",
+   "materiais": {
+    "erva_curativa": 2,
+    "gelatina_slime": 1
+   },
+   "nivel_min": 1,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "pocao_hp",
+   "xp": 10
+  },
+  {
+   "id": "r_pocao_mp",
+   "materiais": {
+    "erva_curativa": 1,
+    "essencia_lumen": 1
+   },
+   "nivel_min": 1,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "pocao_mp",
+   "xp": 10
+  },
+  {
+   "id": "r_elixir",
+   "materiais": {
+    "erva_curativa": 2,
+    "essencia_lumen": 1,
+    "presa_lobo": 1
+   },
+   "nivel_min": 2,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 16
+  },
+  {
+   "id": "r_tonico",
+   "materiais": {
+    "erva_curativa": 2,
+    "fragmento_pedra": 1,
+    "gelatina_slime": 1
+   },
+   "nivel_min": 2,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "tonico_defesa",
+   "xp": 16
+  },
+  {
+   "id": "r_ensopado",
+   "materiais": {
+    "carvao": 1,
+    "cogumelo_saboroso": 2,
+    "erva_curativa": 1
+   },
+   "nivel_min": 1,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "ensopado_vale",
+   "xp": 14
+  },
+  {
+   "id": "r_salada",
+   "materiais": {
+    "erva_curativa": 1,
+    "fruta_do_vale": 2
+   },
+   "nivel_min": 1,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "salada_lumen",
+   "xp": 12
+  },
+  {
+   "id": "r_cha",
+   "materiais": {
+    "erva_curativa": 2,
+    "fruta_do_vale": 1
+   },
+   "nivel_min": 1,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_ervas",
+   "xp": 10
+  },
+  {
+   "id": "r_bolo",
+   "materiais": {
+    "carvao": 1,
+    "fruta_do_vale": 3,
+    "gelatina_slime": 1
+   },
+   "nivel_min": 2,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "bolo_frutas",
+   "xp": 16
+  },
+  {
+   "id": "r_anel",
+   "materiais": {
+    "fibra_vegetal": 1,
+    "minerio_prata": 1
+   },
+   "nivel_min": 1,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "anel_artesao",
+   "xp": 18
+  },
+  {
+   "id": "r_colar",
+   "materiais": {
+    "essencia_lumen": 2,
+    "fibra_vegetal": 2
+   },
+   "nivel_min": 2,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "colar_artesao",
+   "xp": 20
+  },
+  {
+   "id": "r_capa",
+   "materiais": {
+    "fibra_vegetal": 3,
+    "pele_lobo": 1
+   },
+   "nivel_min": 1,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "capa_artesao",
+   "xp": 18
+  },
+  {
+   "id": "r_pedra_fogo",
+   "materiais": {
+    "carvao": 2,
+    "essencia_lumen": 1,
+    "fragmento_pedra": 2
+   },
+   "nivel_min": 2,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "pedra_fogo",
+   "xp": 20
+  },
+  {
+   "id": "r_pedra_gelo",
+   "materiais": {
+    "erva_curativa": 2,
+    "essencia_lumen": 1,
+    "fragmento_pedra": 2
+   },
+   "nivel_min": 2,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "pedra_gelo",
+   "xp": 20
+  },
+  {
+   "id": "r_pedra_luz",
+   "materiais": {
+    "essencia_lumen": 2,
+    "fragmento_guardiao": 1,
+    "minerio_prata": 1
+   },
+   "nivel_min": 3,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "pedra_luz",
+   "xp": 26
+  },
+  {
+   "id": "r_manto_sahr",
+   "materiais": {
+    "bandagem_antiga": 3,
+    "carapaca_areia": 2,
+    "fibra_vegetal": 2
+   },
+   "nivel_min": 3,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_sahr",
+   "xp": 34
+  },
+  {
+   "id": "r_amuleto_sahr",
+   "materiais": {
+    "amuleto_mumia": 1,
+    "cristal_sahr": 2,
+    "fibra_vegetal": 1
+   },
+   "nivel_min": 3,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_sahr",
+   "xp": 34
+  },
+  {
+   "id": "r_elmo_sahr",
+   "materiais": {
+    "bandagem_antiga": 2,
+    "carapaca_areia": 2,
+    "dente_verme": 1
+   },
+   "nivel_min": 3,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_sahr",
+   "xp": 32
+  },
+  {
+   "id": "r_suco_oasis",
+   "materiais": {
+    "agua_cacto": 1,
+    "fruta_cacto": 2,
+    "tamara_dourada": 1
+   },
+   "nivel_min": 2,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "suco_oasis",
+   "xp": 20
+  },
+  {
+   "id": "r_elixir_sahr",
+   "materiais": {
+    "cristal_sahr": 1,
+    "erva_deserto": 2,
+    "ferrao_escorpiao": 1
+   },
+   "nivel_min": 3,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 26
+  },
+  {
+   "id": "r_manto_pantano",
+   "materiais": {
+    "couro_crocodilo": 3,
+    "essencia_espectral": 2,
+    "fibra_vegetal": 2
+   },
+   "nivel_min": 4,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_pantano",
+   "xp": 42
+  },
+  {
+   "id": "r_amuleto_pantano",
+   "materiais": {
+    "cogumelo_luminoso": 2,
+    "fibra_vegetal": 1,
+    "lotus_negra": 2
+   },
+   "nivel_min": 4,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_pantano",
+   "xp": 42
+  },
+  {
+   "id": "r_elmo_pantano",
+   "materiais": {
+    "bolsa_veneno": 1,
+    "couro_crocodilo": 2,
+    "dente_crocodilo": 2
+   },
+   "nivel_min": 4,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_pantano",
+   "xp": 40
+  },
+  {
+   "id": "r_antidoto",
+   "materiais": {
+    "erva_pantano": 2,
+    "lotus_negra": 1
+   },
+   "nivel_min": 2,
+   "profissao": "alquimista",
+   "qtd": 2,
+   "resultado": "antidoto_pantano",
+   "xp": 24
+  },
+  {
+   "id": "r_cha_pantano",
+   "materiais": {
+    "cogumelo_luminoso": 1,
+    "erva_pantano": 2
+   },
+   "nivel_min": 3,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_pantano",
+   "xp": 26
+  },
+  {
+   "id": "r_elixir_pantano",
+   "materiais": {
+    "bolsa_veneno": 1,
+    "erva_pantano": 2,
+    "essencia_espectral": 1
+   },
+   "nivel_min": 4,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 34
+  },
+  {
+   "id": "r_manto_ignis",
+   "materiais": {
+    "escama_salamandra": 3,
+    "fibra_vegetal": 2,
+    "pena_cinza": 2
+   },
+   "nivel_min": 5,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_ignis",
+   "xp": 50
+  },
+  {
+   "id": "r_amuleto_ignis",
+   "materiais": {
+    "cristal_brasa": 2,
+    "fibra_vegetal": 1,
+    "obsidiana": 2
+   },
+   "nivel_min": 5,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_ignis",
+   "xp": 50
+  },
+  {
+   "id": "r_elmo_ignis",
+   "materiais": {
+    "nucleo_obsidiana": 1,
+    "obsidiana": 3
+   },
+   "nivel_min": 5,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_ignis",
+   "xp": 48
+  },
+  {
+   "id": "r_cha_cinzas",
+   "materiais": {
+    "cristal_brasa": 1,
+    "erva_cinza": 2
+   },
+   "nivel_min": 3,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_cinzas",
+   "xp": 30
+  },
+  {
+   "id": "r_elixir_ignis",
+   "materiais": {
+    "cristal_brasa": 1,
+    "erva_cinza": 2,
+    "escama_salamandra": 1
+   },
+   "nivel_min": 5,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 40
+  },
+  {
+   "id": "r_manto_celeste",
+   "materiais": {
+    "essencia_vento": 1,
+    "fibra_vegetal": 2,
+    "pena_celeste": 3
+   },
+   "nivel_min": 6,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_celeste",
+   "xp": 58
+  },
+  {
+   "id": "r_amuleto_celeste",
+   "materiais": {
+    "cristal_celeste": 2,
+    "essencia_vento": 1,
+    "fibra_vegetal": 1
+   },
+   "nivel_min": 6,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_celeste",
+   "xp": 58
+  },
+  {
+   "id": "r_elmo_celeste",
+   "materiais": {
+    "nucleo_nuvem": 1,
+    "nuvem_solidificada": 3
+   },
+   "nivel_min": 6,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_celeste",
+   "xp": 56
+  },
+  {
+   "id": "r_cha_celeste",
+   "materiais": {
+    "cristal_celeste": 1,
+    "erva_celeste": 2
+   },
+   "nivel_min": 4,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_celeste",
+   "xp": 34
+  },
+  {
+   "id": "r_elixir_celeste",
+   "materiais": {
+    "cristal_celeste": 1,
+    "erva_celeste": 2,
+    "essencia_vento": 1
+   },
+   "nivel_min": 6,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 46
+  },
+  {
+   "id": "r_manto_reino",
+   "materiais": {
+    "essencia_espectral": 2,
+    "fibra_vegetal": 2,
+    "pagina_perdida": 2
+   },
+   "nivel_min": 7,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_reino",
+   "xp": 66
+  },
+  {
+   "id": "r_amuleto_reino",
+   "materiais": {
+    "cristal_espectral": 2,
+    "essencia_espectral": 1,
+    "fibra_vegetal": 1
+   },
+   "nivel_min": 7,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_reino",
+   "xp": 66
+  },
+  {
+   "id": "r_elmo_reino",
+   "materiais": {
+    "pedra_gargula": 2,
+    "pedra_reino": 3
+   },
+   "nivel_min": 7,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_reino",
+   "xp": 64
+  },
+  {
+   "id": "r_cha_memorial",
+   "materiais": {
+    "cristal_espectral": 1,
+    "erva_memorial": 2
+   },
+   "nivel_min": 4,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_memorial",
+   "xp": 38
+  },
+  {
+   "id": "r_elixir_reino",
+   "materiais": {
+    "cristal_espectral": 1,
+    "erva_memorial": 2,
+    "essencia_espectral": 1
+   },
+   "nivel_min": 7,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 52
+  },
+  {
+   "id": "r_manto_abissal",
+   "materiais": {
+    "fibra_vegetal": 2,
+    "nucleo_vazio": 2,
+    "selo_umbral": 2
+   },
+   "nivel_min": 8,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_abissal",
+   "xp": 74
+  },
+  {
+   "id": "r_amuleto_abissal",
+   "materiais": {
+    "cristal_violeta": 2,
+    "fibra_vegetal": 1,
+    "nucleo_vazio": 1
+   },
+   "nivel_min": 8,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_abissal",
+   "xp": 74
+  },
+  {
+   "id": "r_elmo_abissal",
+   "materiais": {
+    "garra_abissal": 2,
+    "pedra_abissal": 3
+   },
+   "nivel_min": 8,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_abissal",
+   "xp": 72
+  },
+  {
+   "id": "r_cha_umbral",
+   "materiais": {
+    "cristal_violeta": 1,
+    "erva_umbral": 2
+   },
+   "nivel_min": 5,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_umbral",
+   "xp": 42
+  },
+  {
+   "id": "r_elixir_abissal",
+   "materiais": {
+    "cristal_violeta": 1,
+    "erva_umbral": 2,
+    "nucleo_vazio": 1
+   },
+   "nivel_min": 8,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 58
+  },
+  {
+   "id": "r_manto_trono",
+   "materiais": {
+    "fibra_vegetal": 2,
+    "nucleo_aurora": 2,
+    "pena_querubim": 2
+   },
+   "nivel_min": 9,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "manto_trono",
+   "xp": 82
+  },
+  {
+   "id": "r_amuleto_trono",
+   "materiais": {
+    "cristal_aurora": 2,
+    "fibra_vegetal": 1,
+    "nucleo_aurora": 1
+   },
+   "nivel_min": 9,
+   "profissao": "artesao",
+   "qtd": 1,
+   "resultado": "amuleto_trono",
+   "xp": 82
+  },
+  {
+   "id": "r_elmo_trono",
+   "materiais": {
+    "fragmento_estrela": 2,
+    "pedra_dourada": 3
+   },
+   "nivel_min": 9,
+   "profissao": "ferreiro",
+   "qtd": 1,
+   "resultado": "elmo_trono",
+   "xp": 80
+  },
+  {
+   "id": "r_cha_amanhecer",
+   "materiais": {
+    "cristal_aurora": 1,
+    "erva_amanhecer": 2
+   },
+   "nivel_min": 6,
+   "profissao": "cozinheiro",
+   "qtd": 1,
+   "resultado": "cha_amanhecer",
+   "xp": 48
+  },
+  {
+   "id": "r_elixir_trono",
+   "materiais": {
+    "cristal_aurora": 1,
+    "erva_amanhecer": 2,
+    "nucleo_aurora": 1
+   },
+   "nivel_min": 9,
+   "profissao": "alquimista",
+   "qtd": 1,
+   "resultado": "elixir_forca",
+   "xp": 64
+  }
+ ]
+}

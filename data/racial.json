@@ -1,0 +1,369 @@
+{
+  "_nota": "Habilidades raciais v0.9.0: nomes APROVADOS (docs/racas.md); valores numericos PROVISORIOS de prototipo, balanceados com as formulas v0.4.1. Passiva sempre ativa, ativa em botao proprio do HUD (nao usa os 6 espacos), despertar desbloqueado pela cadeia de missao racial (falar -> cacar/coletar -> prova). Atributos iniciais iguais e toda combinacao raca x classe preservados.",
+  "racas": {
+    "humano": {
+      "cor": "#F59E0B",
+      "icone": "🧭",
+      "passiva": {
+        "nome": "Espírito Adaptável",
+        "icone": "🧭",
+        "descricao": "+5% de XP, +2% de dano e aprende rápido em qualquer caminho.",
+        "efeito": {
+          "xp_pct": 0.05,
+          "dano_pct": 0.02
+        }
+      },
+      "ativa": {
+        "nome": "Determinação Humana",
+        "icone": "🛡",
+        "descricao": "Escudo de 25% do HP máximo, +10% de velocidade e firmeza por 6s (não é interrompido).",
+        "custo_mp": 0,
+        "custo_vigor": 20,
+        "recarga": 18,
+        "dano_mult": 0.0
+      },
+      "despertar": {
+        "nome": "Potencial Inexplorado",
+        "icone": "🌟",
+        "descricao": "Explosão de vontade em área e +25% de dano/+15% de velocidade por 10s.",
+        "custo_mp": 25,
+        "custo_vigor": 20,
+        "recarga": 75,
+        "dano_mult": 3.4
+      },
+      "missao": {
+        "npc": "mira",
+        "titulo": "Origem Humana",
+        "intro": "Os humanos da torre vencem aprendendo. Prove sua versatilidade nos campos do Vale.",
+        "etapa1": {
+          "tipo": "cacada",
+          "alvo": "slime",
+          "qtd": 4,
+          "texto": "Derrote 4 Slimes do Vale."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "Seu potencial despertou. A torre inteira é um caminho aberto."
+      }
+    },
+    "elfo": {
+      "cor": "#34D399",
+      "icone": "🍃",
+      "passiva": {
+        "nome": "Percepção Élfica",
+        "icone": "👁",
+        "descricao": "+3% de crítico, +2% de velocidade, alcance maior e minimapa ampliado.",
+        "efeito": {
+          "critico": 0.03,
+          "velocidade_pct": 0.02,
+          "alcance": 2.0,
+          "minimapa": 0.35
+        }
+      },
+      "ativa": {
+        "nome": "Sintonia Natural",
+        "icone": "🌿",
+        "descricao": "A natureza cura 22% do HP e regenera por 8s.",
+        "custo_mp": 18,
+        "custo_vigor": 0,
+        "recarga": 20,
+        "dano_mult": 0.0
+      },
+      "despertar": {
+        "nome": "Herança Ancestral",
+        "icone": "🏹",
+        "descricao": "Salva de flechas/luz ancestral nos inimigos ao redor (área ampla).",
+        "custo_mp": 30,
+        "custo_vigor": 15,
+        "recarga": 80,
+        "dano_mult": 3.6
+      },
+      "missao": {
+        "npc": "tomas",
+        "titulo": "Origem Élfica",
+        "intro": "Os elfos ouvem a floresta antes de vê-la. Colha com respeito e defenda o bosque.",
+        "etapa1": {
+          "tipo": "coleta",
+          "alvo": "erva",
+          "qtd": 3,
+          "texto": "Colha 3 arbustos de ervas."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "A herança dos antigos floresce em você."
+      }
+    },
+    "anao": {
+      "cor": "#D97706",
+      "icone": "⛏",
+      "passiva": {
+        "nome": "Resistência Ancestral",
+        "icone": "🪨",
+        "descricao": "+6% de defesa, +3% de HP e mão firme na mineração (+1 minério, mais chance de prata).",
+        "efeito": {
+          "defesa_pct": 0.06,
+          "hp_pct": 0.03,
+          "mineracao": 1.0
+        }
+      },
+      "ativa": {
+        "nome": "Olho do Minerador",
+        "icone": "⛏",
+        "descricao": "Por 25s: coleta rende +1, +15% de defesa e escudo de pedra de 12% do HP.",
+        "custo_mp": 10,
+        "custo_vigor": 15,
+        "recarga": 22,
+        "dano_mult": 0.0
+      },
+      "despertar": {
+        "nome": "Forja Ancestral",
+        "icone": "🔥",
+        "descricao": "Armadura ancestral (escudo de 35% do HP) e golpe de terra em área.",
+        "custo_mp": 25,
+        "custo_vigor": 25,
+        "recarga": 85,
+        "dano_mult": 3.8
+      },
+      "missao": {
+        "npc": "breno",
+        "titulo": "Origem Anã",
+        "intro": "Anão de verdade conhece a pedra pelo som. Traga minério e prove a forja no combate.",
+        "etapa1": {
+          "tipo": "coleta",
+          "alvo": "rocha",
+          "qtd": 3,
+          "texto": "Minere 3 rochas de minério."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "A Forja Ancestral reconhece suas mãos."
+      }
+    },
+    "draconiano": {
+      "cor": "#14B8A6",
+      "icone": "🐉",
+      "passiva": {
+        "nome": "Sangue Dracônico",
+        "icone": "🐉",
+        "descricao": "+3% de dano e −5% de dano mágico recebido.",
+        "efeito": {
+          "dano_pct": 0.03,
+          "resist_magica": 0.05
+        }
+      },
+      "ativa": {
+        "nome": "Afinidade Elemental",
+        "icone": "🔥",
+        "descricao": "Sopro elemental em cone à frente.",
+        "custo_mp": 16,
+        "custo_vigor": 10,
+        "recarga": 16,
+        "dano_mult": 2.2
+      },
+      "despertar": {
+        "nome": "Despertar Dracônico",
+        "icone": "🐲",
+        "descricao": "Asas e fúria dracônica: explosão em área, +20% de dano e +15% de defesa por 10s.",
+        "custo_mp": 30,
+        "custo_vigor": 20,
+        "recarga": 90,
+        "dano_mult": 4.0
+      },
+      "missao": {
+        "npc": "mira",
+        "titulo": "Origem Dracônica",
+        "intro": "O sangue antigo pede prova de fogo. Cace os lobos que rondam o Vale.",
+        "etapa1": {
+          "tipo": "cacada",
+          "alvo": "lobo",
+          "qtd": 3,
+          "texto": "Derrote 3 Lobos Cinzentos."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "Suas asas de escamas despertaram!"
+      }
+    },
+    "feral": {
+      "cor": "#F97316",
+      "icone": "🐾",
+      "passiva": {
+        "nome": "Instinto Selvagem",
+        "icone": "🐾",
+        "descricao": "+5% de velocidade e +2% de crítico; sentidos sempre alertas.",
+        "efeito": {
+          "velocidade_pct": 0.05,
+          "critico": 0.02
+        }
+      },
+      "ativa": {
+        "nome": "Faro do Caçador",
+        "icone": "🎯",
+        "descricao": "Avança no alvo marcando a presa: dano, +15% de dano e +10% de crítico por 8s.",
+        "custo_mp": 0,
+        "custo_vigor": 20,
+        "recarga": 15,
+        "dano_mult": 1.9
+      },
+      "despertar": {
+        "nome": "Fúria Primal",
+        "icone": "🦁",
+        "descricao": "Fúria selvagem: +30% de dano, ataques mais rápidos e roubo de vida por 10s.",
+        "custo_mp": 20,
+        "custo_vigor": 25,
+        "recarga": 80,
+        "dano_mult": 2.6
+      },
+      "missao": {
+        "npc": "tomas",
+        "titulo": "Origem Feral",
+        "intro": "O instinto não se ensina, se escuta. Mostre que a caça é sua natureza.",
+        "etapa1": {
+          "tipo": "cacada",
+          "alvo": "lobo",
+          "qtd": 4,
+          "texto": "Derrote 4 Lobos Cinzentos."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "A Fúria Primal corre no seu sangue."
+      }
+    },
+    "etereo": {
+      "cor": "#7DD3FC",
+      "icone": "✨",
+      "passiva": {
+        "nome": "Corpo Etéreo",
+        "icone": "👻",
+        "descricao": "5% de chance de atravessar um golpe sem dano e +4% de MP máximo.",
+        "efeito": {
+          "esquiva": 0.05,
+          "mp_pct": 0.04
+        }
+      },
+      "ativa": {
+        "nome": "Ressonância Espiritual",
+        "icone": "🌀",
+        "descricao": "Desliza como espírito: avanço invulnerável por instantes.",
+        "custo_mp": 14,
+        "custo_vigor": 15,
+        "recarga": 14,
+        "dano_mult": 1.2
+      },
+      "despertar": {
+        "nome": "Transcendência",
+        "icone": "🌌",
+        "descricao": "Onda espiritual em área ampla e breve invulnerabilidade.",
+        "custo_mp": 30,
+        "custo_vigor": 15,
+        "recarga": 85,
+        "dano_mult": 3.6
+      },
+      "missao": {
+        "npc": "lia",
+        "titulo": "Origem Etérea",
+        "intro": "O fluxo de mana da torre sussurra seu nome. Colha a luz e atravesse a prova.",
+        "etapa1": {
+          "tipo": "coleta",
+          "alvo": "erva_lumen",
+          "qtd": 2,
+          "texto": "Colha 2 ervas de Lúmen (Andar 2) — ou ervas do Vale contam também."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "Você tocou o outro lado do véu — e voltou maior."
+      }
+    },
+    "umbrano": {
+      "cor": "#A78BFA",
+      "icone": "🌑",
+      "passiva": {
+        "nome": "Véu Sombrio",
+        "icone": "🌑",
+        "descricao": "+4% de crítico e 3% de chance de sumir do golpe.",
+        "efeito": {
+          "critico": 0.04,
+          "esquiva": 0.03
+        }
+      },
+      "ativa": {
+        "nome": "Passo nas Trevas",
+        "icone": "🗡",
+        "descricao": "Teleporta para trás do alvo e golpeia das sombras (+crítico por 6s).",
+        "custo_mp": 16,
+        "custo_vigor": 15,
+        "recarga": 16,
+        "dano_mult": 2.1
+      },
+      "despertar": {
+        "nome": "Coração Abissal",
+        "icone": "🖤",
+        "descricao": "Explosão sombria em área e +15% de crítico por 10s.",
+        "custo_mp": 30,
+        "custo_vigor": 20,
+        "recarga": 85,
+        "dano_mult": 3.8
+      },
+      "missao": {
+        "npc": "tomas",
+        "titulo": "Origem Umbrana",
+        "intro": "As sombras guardam quem sabe andar nelas. Cace sem ser visto.",
+        "etapa1": {
+          "tipo": "cacada",
+          "alvo": "lobo",
+          "qtd": 3,
+          "texto": "Derrote 3 Lobos Cinzentos."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "O Coração Abissal bate no seu peito."
+      }
+    },
+    "celestial": {
+      "cor": "#FACC15",
+      "icone": "🪽",
+      "passiva": {
+        "nome": "Asas da Aurora",
+        "icone": "🪽",
+        "descricao": "+6% de cura, −5% de dano mágico recebido e regeneração suave.",
+        "efeito": {
+          "cura_pct": 0.06,
+          "resist_magica": 0.05,
+          "regen_pct": 0.002
+        }
+      },
+      "ativa": {
+        "nome": "Bênção Celeste",
+        "icone": "💛",
+        "descricao": "Cura 25% do HP e escudo de luz de 15% do HP.",
+        "custo_mp": 20,
+        "custo_vigor": 0,
+        "recarga": 22,
+        "dano_mult": 0.0
+      },
+      "despertar": {
+        "nome": "Ascensão",
+        "icone": "☀",
+        "descricao": "Asas de aurora: explosão radiante em área, cura e planar (queda lenta) por 12s. Voo completo segue pendente.",
+        "custo_mp": 30,
+        "custo_vigor": 15,
+        "recarga": 90,
+        "dano_mult": 3.6
+      },
+      "missao": {
+        "npc": "mira",
+        "titulo": "Origem Celestial",
+        "intro": "A luz da aurora escolhe guardiões. Proteja o Vale e prove suas asas.",
+        "etapa1": {
+          "tipo": "cacada",
+          "alvo": "slime",
+          "qtd": 4,
+          "texto": "Derrote 4 Slimes do Vale."
+        },
+        "prova_qtd": 6,
+        "prova_texto": "Prova do Despertar: derrote 6 criaturas (elite conta por 3).",
+        "conclusao": "Suas asas se abriram para a aurora!"
+      }
+    }
+  }
+}

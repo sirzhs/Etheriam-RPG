@@ -1,0 +1,2102 @@
+{
+ "_nota": "Habilidades v0.5.0 PROVISORIAS: 3 arvores (ofensiva/defensiva/tecnica) x 3 por classe, pontos por nivel+dominio, redistribuicao gratuita fora de combate, especializacao no dominio 10 (combinar depois).",
+ "classes": {
+  "espadachim": {
+   "habilidades": [
+    {
+     "id": "espadachim_corte_relampago",
+     "nome": "Corte Relâmpago",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "⚡",
+     "descricao": "Avança cortando o inimigo à frente.",
+     "efeito": {
+      "tipo": "dano_dash"
+     },
+     "custo_mp": 10,
+     "custo_vigor": 0,
+     "recarga": 4.0,
+     "dano_mult": 1.8,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_lamina_giratoria",
+     "nome": "Lâmina Giratória",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🌀",
+     "descricao": "Gira a espada atingindo todos ao redor.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 14,
+     "custo_vigor": 10,
+     "recarga": 7.0,
+     "dano_mult": 1.7,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_fio_perfeito",
+     "nome": "Fio Perfeito",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🗡",
+     "descricao": "+8% de dano.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.08
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "espadachim_postura_guarda",
+     "nome": "Postura de Guarda",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🛡",
+     "descricao": "Escudo que absorve 25% do HP máximo.",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.25
+     },
+     "custo_mp": 12,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_corpo_treinado",
+     "nome": "Corpo Treinado",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "💪",
+     "descricao": "+10% de HP máximo.",
+     "efeito": {
+      "passivo": {
+       "hp_pct": 0.1
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_respiracao_guerreiro",
+     "nome": "Respiração do Guerreiro",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🌿",
+     "descricao": "Regenera HP por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "regen",
+      "valor": 0.02,
+      "duracao": 8.0
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 24.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "espadachim_passo_vento",
+     "nome": "Passo do Vento",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "💨",
+     "descricao": "+30% de velocidade por 6s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "velocidade",
+      "valor": 0.3,
+      "duracao": 6.0
+     },
+     "custo_mp": 0,
+     "custo_vigor": 20,
+     "recarga": 10.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_olho_certeiro",
+     "nome": "Olho Certeiro",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🎯",
+     "descricao": "+4% de chance de crítico.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.04
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "espadachim_foco_letal",
+     "nome": "Foco Letal",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🔥",
+     "descricao": "+25% de dano por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "dano",
+      "valor": 0.25,
+      "duracao": 8.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 20.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "espadachim_spec1",
+     "nome": "Mestre das Lâminas",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "espadachim_spec1_assinatura",
+      "nome": "Dança Final das Lâminas",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "💃",
+      "descricao": "Habilidade assinatura de Mestre das Lâminas.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "espadachim_spec2",
+     "nome": "Dançarino das Lâminas",
+     "passiva": {
+      "velocidade_pct": 0.08
+     },
+     "passiva_desc": "+8% de velocidade",
+     "assinatura": {
+      "id": "espadachim_spec2_assinatura",
+      "nome": "Passo do Dançarino",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🩰",
+      "descricao": "Habilidade assinatura de Dançarino das Lâminas.",
+      "efeito": {
+       "tipo": "buff",
+       "stat": "velocidade",
+       "valor": 0.4,
+       "duracao": 6.0
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "espadachim_spec3",
+     "nome": "Espadachim Arcano",
+     "passiva": {
+      "critico": 0.04
+     },
+     "passiva_desc": "+4% de crítico",
+     "assinatura": {
+      "id": "espadachim_spec3_assinatura",
+      "nome": "Lâmina Arcana Suprema",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🔮",
+      "descricao": "Habilidade assinatura de Espadachim Arcano.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.7,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "espadachim_corte_relampago"
+  },
+  "cavaleiro": {
+   "habilidades": [
+    {
+     "id": "cavaleiro_impacto_sagrado",
+     "nome": "Impacto Sagrado",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "✨",
+     "descricao": "Golpe sagrado em área ao redor.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 12,
+     "custo_vigor": 0,
+     "recarga": 6.0,
+     "dano_mult": 1.5,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_investida_lanca",
+     "nome": "Investida de Lança",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🐎",
+     "descricao": "Avança com a lança perfurando.",
+     "efeito": {
+      "tipo": "dano_dash"
+     },
+     "custo_mp": 12,
+     "custo_vigor": 10,
+     "recarga": 6.0,
+     "dano_mult": 1.9,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_forca_juramento",
+     "nome": "Força do Juramento",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "⚔",
+     "descricao": "+7% de dano.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.07
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "cavaleiro_muralha_escudo",
+     "nome": "Muralha de Escudo",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🛡",
+     "descricao": "Escudo que absorve 35% do HP máximo.",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.35
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 18.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_armadura_viva",
+     "nome": "Armadura Viva",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "🏰",
+     "descricao": "+12% de HP e +10% de defesa.",
+     "efeito": {
+      "passivo": {
+       "hp_pct": 0.12,
+       "defesa_pct": 0.1
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_luz_restauradora_cav",
+     "nome": "Luz do Juramento",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "💛",
+     "descricao": "Cura a si mesmo com luz sagrada.",
+     "efeito": {
+      "tipo": "cura",
+      "valor": 0.8
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 20.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "cavaleiro_grito_guerra",
+     "nome": "Grito de Guerra",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "📣",
+     "descricao": "+20% de dano e defesa por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "dano",
+      "valor": 0.2,
+      "duracao": 8.0
+     },
+     "custo_mp": 10,
+     "custo_vigor": 15,
+     "recarga": 18.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_passo_firme",
+     "nome": "Passo Firme",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🥾",
+     "descricao": "+15% de Vigor máximo.",
+     "efeito": {
+      "passivo": {
+       "vigor_pct": 0.15
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "cavaleiro_baluarte",
+     "nome": "Baluarte",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🧱",
+     "descricao": "+40% de defesa por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "defesa",
+      "valor": 0.4,
+      "duracao": 8.0
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 22.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "cavaleiro_spec1",
+     "nome": "Guardião",
+     "passiva": {
+      "hp_pct": 0.1
+     },
+     "passiva_desc": "+10% de HP",
+     "assinatura": {
+      "id": "cavaleiro_spec1_assinatura",
+      "nome": "Muralha Viva",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🏰",
+      "descricao": "Habilidade assinatura de Guardião.",
+      "efeito": {
+       "tipo": "escudo",
+       "valor": 0.5
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "cavaleiro_spec2",
+     "nome": "Templário",
+     "passiva": {
+      "cura_pct": 0.15
+     },
+     "passiva_desc": "+15% de cura",
+     "assinatura": {
+      "id": "cavaleiro_spec2_assinatura",
+      "nome": "Luz do Templário",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "💛",
+      "descricao": "Habilidade assinatura de Templário.",
+      "efeito": {
+       "tipo": "cura",
+       "valor": 1.4
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "cavaleiro_spec3",
+     "nome": "Cavaleiro de Guerra",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "cavaleiro_spec3_assinatura",
+      "nome": "Carga de Guerra",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🐎",
+      "descricao": "Habilidade assinatura de Cavaleiro de Guerra.",
+      "efeito": {
+       "tipo": "dano_dash"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "cavaleiro_impacto_sagrado"
+  },
+  "assassino": {
+   "habilidades": [
+    {
+     "id": "assassino_passo_sombrio",
+     "nome": "Passo Sombrio",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🌑",
+     "descricao": "Surge nas sombras golpeando.",
+     "efeito": {
+      "tipo": "dano_dash"
+     },
+     "custo_mp": 10,
+     "custo_vigor": 0,
+     "recarga": 4.0,
+     "dano_mult": 2.0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_chuva_adagas",
+     "nome": "Chuva de Adagas",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🗡",
+     "descricao": "Adagas em área ao redor.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 14,
+     "custo_vigor": 10,
+     "recarga": 7.0,
+     "dano_mult": 1.6,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_ponto_vital",
+     "nome": "Ponto Vital",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🎯",
+     "descricao": "+5% de crítico e +5% de dano.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.05,
+       "dano_pct": 0.05
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "assassino_veu_sombra",
+     "nome": "Véu de Sombra",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "👤",
+     "descricao": "Escudo de sombras (20% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.2
+     },
+     "custo_mp": 12,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_corpo_leve",
+     "nome": "Corpo Leve",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "🪶",
+     "descricao": "+12% de velocidade.",
+     "efeito": {
+      "passivo": {
+       "velocidade_pct": 0.12
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_segundo_folego",
+     "nome": "Segundo Fôlego",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🌿",
+     "descricao": "Regenera HP por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "regen",
+      "valor": 0.02,
+      "duracao": 8.0
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 24.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "assassino_danca_laminas",
+     "nome": "Dança das Lâminas",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "💃",
+     "descricao": "+30% de velocidade por 6s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "velocidade",
+      "valor": 0.3,
+      "duracao": 6.0
+     },
+     "custo_mp": 0,
+     "custo_vigor": 20,
+     "recarga": 10.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_sede_sangue",
+     "nome": "Sede de Sangue",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🩸",
+     "descricao": "+8% de dano.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.08
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "assassino_execucao",
+     "nome": "Execução",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "☠",
+     "descricao": "Golpe final devastador.",
+     "efeito": {
+      "tipo": "dano_dash"
+     },
+     "custo_mp": 20,
+     "custo_vigor": 15,
+     "recarga": 14.0,
+     "dano_mult": 2.6,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "assassino_spec1",
+     "nome": "Sombra",
+     "passiva": {
+      "critico": 0.05
+     },
+     "passiva_desc": "+5% de crítico",
+     "assinatura": {
+      "id": "assassino_spec1_assinatura",
+      "nome": "Golpe da Sombra",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌑",
+      "descricao": "Habilidade assinatura de Sombra.",
+      "efeito": {
+       "tipo": "dano_dash"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 3.0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "assassino_spec2",
+     "nome": "Duelista",
+     "passiva": {
+      "dano_pct": 0.05
+     },
+     "passiva_desc": "+5% de dano",
+     "assinatura": {
+      "id": "assassino_spec2_assinatura",
+      "nome": "Duelo Perfeito",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🤺",
+      "descricao": "Habilidade assinatura de Duelista.",
+      "efeito": {
+       "tipo": "buff",
+       "stat": "dano",
+       "valor": 0.35,
+       "duracao": 8.0
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "assassino_spec3",
+     "nome": "Veneficista",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "assassino_spec3_assinatura",
+      "nome": "Veneno Mortal",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "☠",
+      "descricao": "Habilidade assinatura de Veneficista.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.6,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "assassino_passo_sombrio"
+  },
+  "arqueiro": {
+   "habilidades": [
+    {
+     "id": "arqueiro_flecha_perfurante",
+     "nome": "Flecha Perfurante",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🏹",
+     "descricao": "Flecha que atravessa o alvo.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 10,
+     "custo_vigor": 0,
+     "recarga": 3.5,
+     "dano_mult": 1.9,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_chuva_flechas",
+     "nome": "Chuva de Flechas",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🌧",
+     "descricao": "Flechas caem em área.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 8.0,
+     "dano_mult": 1.7,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_mira_fina",
+     "nome": "Mira Fina",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🎯",
+     "descricao": "+5% de crítico.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.05
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "arqueiro_manto_folhas",
+     "nome": "Manto de Folhas",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🍃",
+     "descricao": "Escudo natural (20% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.2
+     },
+     "custo_mp": 12,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_pes_leves",
+     "nome": "Pés Leves",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "👣",
+     "descricao": "+10% de velocidade e Vigor.",
+     "efeito": {
+      "passivo": {
+       "velocidade_pct": 0.1,
+       "vigor_pct": 0.1
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_erva_cacador",
+     "nome": "Erva do Caçador",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🌿",
+     "descricao": "Cura com ervas da floresta.",
+     "efeito": {
+      "tipo": "cura",
+      "valor": 0.7
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 22.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "arqueiro_tiro_rapido",
+     "nome": "Tiro Rápido",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "⚡",
+     "descricao": "+25% de dano por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "dano",
+      "valor": 0.25,
+      "duracao": 8.0
+     },
+     "custo_mp": 14,
+     "custo_vigor": 10,
+     "recarga": 18.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_olho_aguia",
+     "nome": "Olho de Águia",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🦅",
+     "descricao": "+6% de dano.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.06
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "arqueiro_flecha_celeste",
+     "nome": "Flecha Celeste",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌟",
+     "descricao": "Tiro lendário de dano massivo.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 22,
+     "custo_vigor": 0,
+     "recarga": 14.0,
+     "dano_mult": 2.7,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "arqueiro_spec1",
+     "nome": "Atirador de Elite",
+     "passiva": {
+      "critico": 0.05
+     },
+     "passiva_desc": "+5% de crítico",
+     "assinatura": {
+      "id": "arqueiro_spec1_assinatura",
+      "nome": "Tiro do Destino",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🎯",
+      "descricao": "Habilidade assinatura de Atirador de Elite.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 3.0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "arqueiro_spec2",
+     "nome": "Caçador",
+     "passiva": {
+      "hp_pct": 0.08
+     },
+     "passiva_desc": "+8% de HP",
+     "assinatura": {
+      "id": "arqueiro_spec2_assinatura",
+      "nome": "Chamado da Floresta",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌲",
+      "descricao": "Habilidade assinatura de Caçador.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.7,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "arqueiro_spec3",
+     "nome": "Arqueiro Elemental",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "arqueiro_spec3_assinatura",
+      "nome": "Flecha Elemental Suprema",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌈",
+      "descricao": "Habilidade assinatura de Arqueiro Elemental.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "arqueiro_flecha_perfurante"
+  },
+  "mago_elemental": {
+   "habilidades": [
+    {
+     "id": "mago_elemental_bola_fogo",
+     "nome": "Bola de Fogo",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🔥",
+     "descricao": "Explosão de fogo no alvo.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 3.0,
+     "dano_mult": 2.1,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_nova_geada",
+     "nome": "Nova de Geada",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "❄",
+     "descricao": "Gelo em área ao redor.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 8.0,
+     "dano_mult": 1.8,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_afinidade_elemental",
+     "nome": "Afinidade Elemental",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🌋",
+     "descricao": "+9% de dano mágico.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.09
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "mago_elemental_barreira_chamas",
+     "nome": "Barreira de Chamas",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🧱",
+     "descricao": "Escudo de fogo (22% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.22
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_mente_clara",
+     "nome": "Mente Clara",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "💎",
+     "descricao": "+15% de MP máximo.",
+     "efeito": {
+      "passivo": {
+       "mp_pct": 0.15
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_fonte_mana",
+     "nome": "Fonte de Mana",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "💧",
+     "descricao": "Regenera HP e foco por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "regen",
+      "valor": 0.018,
+      "duracao": 8.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 24.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "mago_elemental_sobrecarga",
+     "nome": "Sobrecarga",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "⚡",
+     "descricao": "+28% de dano por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "dano",
+      "valor": 0.28,
+      "duracao": 8.0
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 20.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_critico_arcano_el",
+     "nome": "Faísca Crítica",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "✨",
+     "descricao": "+4% de crítico.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.04
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_elemental_tempestade",
+     "nome": "Tempestade",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌩",
+     "descricao": "Raios em área devastadora.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 26,
+     "custo_vigor": 0,
+     "recarga": 15.0,
+     "dano_mult": 2.5,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "mago_elemental_spec1",
+     "nome": "Mestre das Chamas",
+     "passiva": {
+      "dano_pct": 0.07
+     },
+     "passiva_desc": "+7% de dano",
+     "assinatura": {
+      "id": "mago_elemental_spec1_assinatura",
+      "nome": "Inferno Primordial",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌋",
+      "descricao": "Habilidade assinatura de Mestre das Chamas.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 3.0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "mago_elemental_spec2",
+     "nome": "Senhor das Geadas",
+     "passiva": {
+      "defesa_pct": 0.1
+     },
+     "passiva_desc": "+10% de defesa",
+     "assinatura": {
+      "id": "mago_elemental_spec2_assinatura",
+      "nome": "Zero Absoluto",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🧊",
+      "descricao": "Habilidade assinatura de Senhor das Geadas.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "mago_elemental_spec3",
+     "nome": "Condutor da Tempestade",
+     "passiva": {
+      "critico": 0.04
+     },
+     "passiva_desc": "+4% de crítico",
+     "assinatura": {
+      "id": "mago_elemental_spec3_assinatura",
+      "nome": "Olho da Tempestade",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌩",
+      "descricao": "Habilidade assinatura de Condutor da Tempestade.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.9,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "mago_elemental_bola_fogo"
+  },
+  "mago_arcano": {
+   "habilidades": [
+    {
+     "id": "mago_arcano_nova_arcana",
+     "nome": "Nova Arcana",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🔮",
+     "descricao": "Explosão arcana em área.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 6.0,
+     "dano_mult": 1.8,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_lanca_arcana",
+     "nome": "Lança Arcana",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "💜",
+     "descricao": "Projétil arcano perfurante.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 3.5,
+     "dano_mult": 2.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_teoria_profunda",
+     "nome": "Teoria Profunda",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "📚",
+     "descricao": "+9% de dano mágico.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.09
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "mago_arcano_escudo_runico",
+     "nome": "Escudo Rúnico",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🛡",
+     "descricao": "Escudo de runas (25% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.25
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_reserva_arcana",
+     "nome": "Reserva Arcana",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "💎",
+     "descricao": "+18% de MP máximo.",
+     "efeito": {
+      "passivo": {
+       "mp_pct": 0.18
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_transmutacao",
+     "nome": "Transmutação Vital",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "♻",
+     "descricao": "Converte mana em cura.",
+     "efeito": {
+      "tipo": "cura",
+      "valor": 0.8
+     },
+     "custo_mp": 20,
+     "custo_vigor": 0,
+     "recarga": 22.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "mago_arcano_dobra_espacial",
+     "nome": "Dobra Espacial",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌀",
+     "descricao": "+35% de velocidade por 5s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "velocidade",
+      "valor": 0.35,
+      "duracao": 5.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 12.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_selos_precisos",
+     "nome": "Selos Precisos",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🎯",
+     "descricao": "+4% de crítico.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.04
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "mago_arcano_colapso_arcano",
+     "nome": "Colapso Arcano",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌌",
+     "descricao": "Colapso de mana em área.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 28,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 2.6,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "mago_arcano_spec1",
+     "nome": "Manipulador Espacial",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "mago_arcano_spec1_assinatura",
+      "nome": "Ruptura Espacial",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌀",
+      "descricao": "Habilidade assinatura de Manipulador Espacial.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.9,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "mago_arcano_spec2",
+     "nome": "Mestre dos Selos",
+     "passiva": {
+      "mp_pct": 0.12
+     },
+     "passiva_desc": "+12% de MP",
+     "assinatura": {
+      "id": "mago_arcano_spec2_assinatura",
+      "nome": "Grande Selo",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🔏",
+      "descricao": "Habilidade assinatura de Mestre dos Selos.",
+      "efeito": {
+       "tipo": "escudo",
+       "valor": 0.45
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "mago_arcano_spec3",
+     "nome": "Arquimago",
+     "passiva": {
+      "dano_pct": 0.07
+     },
+     "passiva_desc": "+7% de dano",
+     "assinatura": {
+      "id": "mago_arcano_spec3_assinatura",
+      "nome": "Apoteose Arcana",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🌌",
+      "descricao": "Habilidade assinatura de Arquimago.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 3.1,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "mago_arcano_nova_arcana"
+  },
+  "clerigo": {
+   "habilidades": [
+    {
+     "id": "clerigo_luz_restauradora",
+     "nome": "Luz Restauradora",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "💛",
+     "descricao": "Cura poderosa com luz sagrada.",
+     "efeito": {
+      "tipo": "cura",
+      "valor": 1.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 8.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_julgamento",
+     "nome": "Julgamento",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "⚖",
+     "descricao": "Luz sagrada que fere o alvo.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 12,
+     "custo_vigor": 0,
+     "recarga": 4.0,
+     "dano_mult": 1.8,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_fe_inabalavel",
+     "nome": "Fé Inabalável",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🕊",
+     "descricao": "+8% de dano sagrado.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.08
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_egide_sagrada",
+     "nome": "Égide Sagrada",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🛡",
+     "descricao": "Escudo sagrado (30% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.3
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_coracao_sereno",
+     "nome": "Coração Sereno",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "🤍",
+     "descricao": "+12% de HP e +12% de MP.",
+     "efeito": {
+      "passivo": {
+       "hp_pct": 0.12,
+       "mp_pct": 0.12
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "clerigo_bencao_renovacao",
+     "nome": "Bênção da Renovação",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌿",
+     "descricao": "Regenera HP por 10s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "regen",
+      "valor": 0.025,
+      "duracao": 10.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 24.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_ira_divina",
+     "nome": "Ira Divina",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🔆",
+     "descricao": "Luz em área contra inimigos.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 9.0,
+     "dano_mult": 1.9,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "clerigo_maos_curandeiras",
+     "nome": "Mãos Curandeiras",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🙏",
+     "descricao": "+20% de cura.",
+     "efeito": {
+      "passivo": {
+       "cura_pct": 0.2
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "clerigo_milagre",
+     "nome": "Milagre",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🌟",
+     "descricao": "Cura imensa e escudo.",
+     "efeito": {
+      "tipo": "cura",
+      "valor": 1.8
+     },
+     "custo_mp": 30,
+     "custo_vigor": 0,
+     "recarga": 30.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "clerigo_spec1",
+     "nome": "Sacerdote",
+     "passiva": {
+      "cura_pct": 0.2
+     },
+     "passiva_desc": "+20% de cura",
+     "assinatura": {
+      "id": "clerigo_spec1_assinatura",
+      "nome": "Graça Plena",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🕊",
+      "descricao": "Habilidade assinatura de Sacerdote.",
+      "efeito": {
+       "tipo": "cura",
+       "valor": 2.0
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "clerigo_spec2",
+     "nome": "Paladino Sagrado",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "clerigo_spec2_assinatura",
+      "nome": "Martelo Sagrado",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🔨",
+      "descricao": "Habilidade assinatura de Paladino Sagrado.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.7,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "clerigo_spec3",
+     "nome": "Exorcista",
+     "passiva": {
+      "critico": 0.04
+     },
+     "passiva_desc": "+4% de crítico",
+     "assinatura": {
+      "id": "clerigo_spec3_assinatura",
+      "nome": "Exorcismo Maior",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "✝",
+      "descricao": "Habilidade assinatura de Exorcista.",
+      "efeito": {
+       "tipo": "dano_projetil"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "clerigo_luz_restauradora"
+  },
+  "invocador": {
+   "habilidades": [
+    {
+     "id": "invocador_espirito_guardiao",
+     "nome": "Espírito Guardião",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "👻",
+     "descricao": "Espírito ataca o alvo.",
+     "efeito": {
+      "tipo": "dano_projetil"
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 5.0,
+     "dano_mult": 1.7,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_enxame_espiritos",
+     "nome": "Enxame de Espíritos",
+     "arvore": "ofensiva",
+     "tipo": "ativa",
+     "icone": "🦋",
+     "descricao": "Espíritos em área.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 8.0,
+     "dano_mult": 1.7,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_vinculo_espiritual",
+     "nome": "Vínculo Espiritual",
+     "arvore": "ofensiva",
+     "tipo": "passiva",
+     "icone": "🔗",
+     "descricao": "+8% de dano.",
+     "efeito": {
+      "passivo": {
+       "dano_pct": 0.08
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "invocador_manto_espiritual",
+     "nome": "Manto Espiritual",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🧥",
+     "descricao": "Escudo espiritual (22% do HP).",
+     "efeito": {
+      "tipo": "escudo",
+      "valor": 0.22
+     },
+     "custo_mp": 14,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_alma_ampla",
+     "nome": "Alma Ampla",
+     "arvore": "defensiva",
+     "tipo": "passiva",
+     "icone": "💎",
+     "descricao": "+15% de MP e +8% de HP.",
+     "efeito": {
+      "passivo": {
+       "mp_pct": 0.15,
+       "hp_pct": 0.08
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_canto_restaurador",
+     "nome": "Canto Restaurador",
+     "arvore": "defensiva",
+     "tipo": "ativa",
+     "icone": "🎵",
+     "descricao": "Regenera HP por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "regen",
+      "valor": 0.02,
+      "duracao": 8.0
+     },
+     "custo_mp": 16,
+     "custo_vigor": 0,
+     "recarga": 24.0,
+     "dano_mult": 0,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    },
+    {
+     "id": "invocador_furia_ancestral",
+     "nome": "Fúria Ancestral",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🔥",
+     "descricao": "+25% de dano por 8s.",
+     "efeito": {
+      "tipo": "buff",
+      "stat": "dano",
+      "valor": 0.25,
+      "duracao": 8.0
+     },
+     "custo_mp": 18,
+     "custo_vigor": 0,
+     "recarga": 20.0,
+     "dano_mult": 0,
+     "nivel_req": 1,
+     "dominio_req": 1,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_sintonia",
+     "nome": "Sintonia",
+     "arvore": "tecnica",
+     "tipo": "passiva",
+     "icone": "🎯",
+     "descricao": "+4% de crítico.",
+     "efeito": {
+      "passivo": {
+       "critico": 0.04
+      }
+     },
+     "custo_mp": 0,
+     "custo_vigor": 0,
+     "recarga": 0.0,
+     "dano_mult": 0.0,
+     "nivel_req": 4,
+     "dominio_req": 4,
+     "custo_pontos": 1
+    },
+    {
+     "id": "invocador_eidolon_supremo",
+     "nome": "Eidolon Supremo",
+     "arvore": "tecnica",
+     "tipo": "ativa",
+     "icone": "🐉",
+     "descricao": "Invoca o eidolon em área.",
+     "efeito": {
+      "tipo": "dano_aoe"
+     },
+     "custo_mp": 28,
+     "custo_vigor": 0,
+     "recarga": 16.0,
+     "dano_mult": 2.6,
+     "nivel_req": 8,
+     "dominio_req": 10,
+     "custo_pontos": 2
+    }
+   ],
+   "especializacoes": [
+    {
+     "id": "invocador_spec1",
+     "nome": "Mestre das Feras",
+     "passiva": {
+      "dano_pct": 0.06
+     },
+     "passiva_desc": "+6% de dano",
+     "assinatura": {
+      "id": "invocador_spec1_assinatura",
+      "nome": "Fera Ancestral",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🐺",
+      "descricao": "Habilidade assinatura de Mestre das Feras.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 2.8,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "invocador_spec2",
+     "nome": "Conjurador Espiritual",
+     "passiva": {
+      "mp_pct": 0.12
+     },
+     "passiva_desc": "+12% de MP",
+     "assinatura": {
+      "id": "invocador_spec2_assinatura",
+      "nome": "Coro Espiritual",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🎶",
+      "descricao": "Habilidade assinatura de Conjurador Espiritual.",
+      "efeito": {
+       "tipo": "buff",
+       "stat": "regen",
+       "valor": 0.03,
+       "duracao": 10.0
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    },
+    {
+     "id": "invocador_spec3",
+     "nome": "Mestre dos Eidolons",
+     "passiva": {
+      "dano_pct": 0.07
+     },
+     "passiva_desc": "+7% de dano",
+     "assinatura": {
+      "id": "invocador_spec3_assinatura",
+      "nome": "Eidolon Celestial",
+      "arvore": "especializacao",
+      "tipo": "ativa",
+      "icone": "🐉",
+      "descricao": "Habilidade assinatura de Mestre dos Eidolons.",
+      "efeito": {
+       "tipo": "dano_aoe"
+      },
+      "custo_mp": 24,
+      "custo_vigor": 0,
+      "recarga": 18.0,
+      "dano_mult": 3.0,
+      "nivel_req": 1,
+      "dominio_req": 10,
+      "custo_pontos": 0
+     }
+    }
+   ],
+   "habilidade_inicial": "invocador_espirito_guardiao"
+  }
+ }
+}
